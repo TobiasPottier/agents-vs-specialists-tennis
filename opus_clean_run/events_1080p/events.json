@@ -1,0 +1,746 @@
+{
+ "E01": [
+  {
+   "frame": 0,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.4,
+   "evidence": "[pre-serve ball bounce] Ball at ground by server foot, rising from frame 1; descent precedes clip; audio thud"
+  },
+  {
+   "frame": 18,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.6,
+   "evidence": "[pre-serve ball bounce] Ball lowest at 18-19, true contact about midway"
+  },
+  {
+   "frame": 37,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.65,
+   "evidence": "[pre-serve ball bounce] Ball lowest at 37, symmetric at 36/38"
+  },
+  {
+   "frame": 56,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.65,
+   "evidence": "[pre-serve ball bounce] Ball lowest at 56, rising by 57-58"
+  },
+  {
+   "frame": 121,
+   "type": "hit",
+   "side": "far",
+   "serve": true,
+   "confidence": 0.96,
+   "evidence": "Toss still falling at 120, ball streaks off racket at 121"
+  },
+  {
+   "frame": 137,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.95,
+   "evidence": "Steep descent to 136, ball flat and slower at 137"
+  },
+  {
+   "frame": 146,
+   "type": "hit",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.95,
+   "evidence": "Ball on racket at 146, reversed at 147"
+  },
+  {
+   "frame": 180,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.9,
+   "evidence": "Slow descent ends 179-180, then ball climbs steeply"
+  },
+  {
+   "frame": 200,
+   "type": "hit",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.72,
+   "evidence": "Racket passes ball at 200-201; descent halts at 201; soft contact, +/-1 frame"
+  },
+  {
+   "frame": 216,
+   "type": "hit",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.95,
+   "evidence": "Volley: ball on racket face at 216, direction changes at 217"
+  },
+  {
+   "frame": 229,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.75,
+   "evidence": "After net contact ball drops, lowest at 229, rises from 230"
+  },
+  {
+   "frame": 250,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.6,
+   "evidence": "[dead ball, after point] Second drop, lowest at 249-250"
+  },
+  {
+   "frame": 266,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.5,
+   "evidence": "[dead ball, after point] Third low bounce in alley, lowest at 266-267"
+  }
+ ],
+ "E02": [
+  {
+   "frame": 48,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.65,
+   "evidence": "[pre-serve ball bounce] Ball lowest at 48, rising at 49"
+  },
+  {
+   "frame": 66,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.6,
+   "evidence": "[pre-serve ball bounce] Ball lowest at 66, rising at 67"
+  },
+  {
+   "frame": 122,
+   "type": "hit",
+   "side": "far",
+   "serve": true,
+   "confidence": 0.95,
+   "evidence": "Racket meets ball at 122, downward streak at 123"
+  },
+  {
+   "frame": 135,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.92,
+   "evidence": "Steep streak to 134, slow flat ball at 135; contact near 134.5"
+  },
+  {
+   "frame": 147,
+   "type": "hit",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.9,
+   "evidence": "Ball incoming at 146, outgoing streak beside racket at 147"
+  },
+  {
+   "frame": 189,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.93,
+   "evidence": "Ball lowest at baseline at 189, up at 190"
+  },
+  {
+   "frame": 192,
+   "type": "hit",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.92,
+   "evidence": "Half-volley pickup: racket at ball at 192, path changes at 193"
+  },
+  {
+   "frame": 230,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.88,
+   "evidence": "Steep descent to 230, ball flat from 231"
+  },
+  {
+   "frame": 240,
+   "type": "hit",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.9,
+   "evidence": "Ball beside racket head at 240, outgoing streak at 241"
+  },
+  {
+   "frame": 268,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.92,
+   "evidence": "Descent ends at 268 left of singles line, sharp upward kink at 269"
+  },
+  {
+   "frame": 295,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.55,
+   "evidence": "[dead ball, after point] Second bounce behind baseline, lowest at 295, up at 296"
+  }
+ ],
+ "E03": [
+  {
+   "frame": 14,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.6,
+   "evidence": "[pre-serve ball bounce] Ball near ground 14-15, symmetric heights at 13/16"
+  },
+  {
+   "frame": 29,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.6,
+   "evidence": "[pre-serve ball bounce] Ball lowest at baseline at 29-30"
+  },
+  {
+   "frame": 131,
+   "type": "hit",
+   "side": "far",
+   "serve": true,
+   "confidence": 0.94,
+   "evidence": "Racket at ball at 131, ball accelerates down by 132"
+  },
+  {
+   "frame": 146,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.95,
+   "evidence": "Streak shows ground contact at 146, slow ball at 147"
+  },
+  {
+   "frame": 155,
+   "type": "hit",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.92,
+   "evidence": "Ball over racket face at 155, outgoing streak at 156"
+  },
+  {
+   "frame": 180,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.93,
+   "evidence": "Descent ends at 180, sharp climb from 181"
+  },
+  {
+   "frame": 192,
+   "type": "hit",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.92,
+   "evidence": "Racket passes ball at 192, path reverses at 193"
+  },
+  {
+   "frame": 215,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.92,
+   "evidence": "Steep streak at 215, flat slow ball at 216"
+  },
+  {
+   "frame": 225,
+   "type": "hit",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.88,
+   "evidence": "Outgoing streak on racket at 225; contact between 224 and 225"
+  },
+  {
+   "frame": 252,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.8,
+   "evidence": "After net contact ball drops, lowest at 252, rises from 253"
+  },
+  {
+   "frame": 271,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.6,
+   "evidence": "[dead ball, after point] Second bounce, lowest at 271"
+  },
+  {
+   "frame": 287,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.5,
+   "evidence": "[dead ball, after point] Third low bounce, lowest near 287"
+  }
+ ],
+ "E04": [
+  {
+   "frame": 40,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.45,
+   "evidence": "[pre-serve ball bounce] Faint ball falls to 38, hidden by foot, rising at 41"
+  },
+  {
+   "frame": 123,
+   "type": "hit",
+   "side": "far",
+   "serve": true,
+   "confidence": 0.95,
+   "evidence": "Ball at racket head at 123, streak at 124"
+  },
+  {
+   "frame": 136,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.9,
+   "evidence": "Steep streak at 136, slow flat ball at 137"
+  },
+  {
+   "frame": 146,
+   "type": "hit",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.95,
+   "evidence": "Ball overlaps racket at 146, reversed at 147"
+  },
+  {
+   "frame": 169,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.92,
+   "evidence": "Descent ends at 169, climbs from 170"
+  },
+  {
+   "frame": 182,
+   "type": "hit",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.9,
+   "evidence": "Racket passes ball at 181-182, sideways direction reverses at 182"
+  },
+  {
+   "frame": 222,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.93,
+   "evidence": "Streaked descent to 221, rising after 222"
+  },
+  {
+   "frame": 241,
+   "type": "hit",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.95,
+   "evidence": "Ball on racket at 241, outgoing streak at 242"
+  },
+  {
+   "frame": 265,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.85,
+   "evidence": "Ball at baseline at 265, steep climb from 266; hard to see on line"
+  },
+  {
+   "frame": 340,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.4,
+   "evidence": "[dead ball, after point] A ball falls behind baseline, lowest at 340, up at 341"
+  }
+ ],
+ "E05": [
+  {
+   "frame": 44,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.5,
+   "evidence": "[pre-serve ball bounce] First frame after cut: ball at foot height, rising at 45"
+  },
+  {
+   "frame": 60,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.7,
+   "evidence": "[pre-serve ball bounce] Ball lowest at 60, symmetric at 59/61"
+  },
+  {
+   "frame": 114,
+   "type": "hit",
+   "side": "near",
+   "serve": true,
+   "confidence": 0.93,
+   "evidence": "Falling toss at 113, ball leaves racket at 114"
+  },
+  {
+   "frame": 123,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.9,
+   "evidence": "Slow descent ends at 123, steep climb from 124"
+  },
+  {
+   "frame": 131,
+   "type": "hit",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.92,
+   "evidence": "Racket at ball at 131, path turns at 132"
+  },
+  {
+   "frame": 173,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.94,
+   "evidence": "Steep streak at 172, ball lowest at 173, up at 174"
+  },
+  {
+   "frame": 186,
+   "type": "hit",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.92,
+   "evidence": "Ball incoming at 186 as racket arrives, outgoing at 187"
+  },
+  {
+   "frame": 200,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.92,
+   "evidence": "Descent ends 199-200, steep climb from 201"
+  },
+  {
+   "frame": 221,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.6,
+   "evidence": "[dead ball, after point] Second bounce near back wall, lowest at 221, up at 222"
+  }
+ ],
+ "E06": [
+  {
+   "frame": 75,
+   "type": "hit",
+   "side": "far",
+   "serve": true,
+   "confidence": 0.96,
+   "evidence": "Ball on racket at 75, streak down at 76"
+  },
+  {
+   "frame": 86,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.93,
+   "evidence": "Steep streak at 85, slow ball at 86; contact near 85.6"
+  },
+  {
+   "frame": 94,
+   "type": "hit",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.95,
+   "evidence": "Ball on racket face at 94, reversed at 95"
+  },
+  {
+   "frame": 118,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.94,
+   "evidence": "Descent ends inside baseline at 118, up at 119"
+  },
+  {
+   "frame": 121,
+   "type": "hit",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.95,
+   "evidence": "Ball on racket at 121, turns left at 122"
+  },
+  {
+   "frame": 147,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.95,
+   "evidence": "Steep streak at 146, lowest at 147, up at 148"
+  },
+  {
+   "frame": 156,
+   "type": "hit",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.95,
+   "evidence": "Ball on racket at 156, reversed at 157"
+  },
+  {
+   "frame": 178,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.92,
+   "evidence": "Descent ends 177-178, climb from 179"
+  },
+  {
+   "frame": 186,
+   "type": "hit",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.95,
+   "evidence": "Ball on racket at 186, crosses court from 187"
+  },
+  {
+   "frame": 205,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.94,
+   "evidence": "Steep streak at 204, flat ball at 205"
+  },
+  {
+   "frame": 218,
+   "type": "hit",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.88,
+   "evidence": "Incoming at 217, outgoing streak at 218; contact near 217.5"
+  },
+  {
+   "frame": 241,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.8,
+   "evidence": "After net contact ball drops, lowest at 241-242"
+  },
+  {
+   "frame": 256,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.6,
+   "evidence": "[dead ball, after point] Second bounce, lowest at 255-256"
+  },
+  {
+   "frame": 266,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.5,
+   "evidence": "[dead ball, after point] Third low bounce, lowest at 266"
+  },
+  {
+   "frame": 272,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.35,
+   "evidence": "[dead ball, after point] Very low hop before rolling"
+  }
+ ],
+ "E07": [
+  {
+   "frame": 9,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.55,
+   "evidence": "[pre-serve ball bounce] Close-up through net: ball down at 8, up at 10, contact hidden by frame edge; audio thud"
+  },
+  {
+   "frame": 23,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.6,
+   "evidence": "[pre-serve ball bounce] Close-up: ball at bottom edge at 23, up at 24"
+  },
+  {
+   "frame": 38,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.55,
+   "evidence": "[pre-serve ball bounce] Close-up: ball symmetric at 37/39, contact out of view at 38; audio thud"
+  },
+  {
+   "frame": 53,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.6,
+   "evidence": "[pre-serve ball bounce] Close-up: ball at bottom edge at 53, up at 54"
+  },
+  {
+   "frame": 107,
+   "type": "hit",
+   "side": "near",
+   "serve": true,
+   "confidence": 0.92,
+   "evidence": "Racket reaches falling ball at 107, outgoing streak at 108"
+  },
+  {
+   "frame": 120,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.92,
+   "evidence": "Descent ends at 120, steep climb from 121"
+  },
+  {
+   "frame": 127,
+   "type": "hit",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.93,
+   "evidence": "Racket at ball at 127, path flattens and turns"
+  },
+  {
+   "frame": 157,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.94,
+   "evidence": "Steep streak at 156, lowest at 157, up at 158"
+  },
+  {
+   "frame": 166,
+   "type": "hit",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.9,
+   "evidence": "Ball at racket at 166, blurred contact into 167"
+  },
+  {
+   "frame": 203,
+   "type": "hit",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.85,
+   "evidence": "Overhead: ball at racket tip at 202, downward streak at 203; audio favours 203"
+  },
+  {
+   "frame": 209,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.9,
+   "evidence": "Steep streak at 208, flat ball at 209"
+  }
+ ],
+ "E08": [
+  {
+   "frame": 1,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.65,
+   "evidence": "[pre-serve ball bounce] Ball lowest at 1, rising at 2"
+  },
+  {
+   "frame": 16,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.6,
+   "evidence": "[pre-serve ball bounce] Ball lowest at 16-17"
+  },
+  {
+   "frame": 96,
+   "type": "hit",
+   "side": "near",
+   "serve": true,
+   "confidence": 0.93,
+   "evidence": "Racket at falling ball at 96, outgoing streak at 97"
+  },
+  {
+   "frame": 108,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.92,
+   "evidence": "Slow descent ends just over net tape at 108, steep climb at 109"
+  },
+  {
+   "frame": 118,
+   "type": "hit",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.92,
+   "evidence": "Racket at ball at 118, sideways direction reverses"
+  },
+  {
+   "frame": 140,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.93,
+   "evidence": "Steep streak at 140, slow ball at 141"
+  },
+  {
+   "frame": 150,
+   "type": "hit",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.93,
+   "evidence": "Ball beside racket at 150, reversed by 152"
+  },
+  {
+   "frame": 172,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.9,
+   "evidence": "Descent ends 171-172, steep climb from 173"
+  },
+  {
+   "frame": 183,
+   "type": "hit",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.8,
+   "evidence": "Path turns right between 183 and 184; audio supports 183"
+  },
+  {
+   "frame": 209,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.92,
+   "evidence": "Steep streak at 208, flat ball at 209, beyond baseline"
+  }
+ ]
+}

@@ -1,0 +1,498 @@
+{
+ "E01": [
+  {
+   "frame": 121,
+   "type": "hit",
+   "side": "far",
+   "serve": true,
+   "confidence": 0.75,
+   "evidence": "Racket head at full reach at 120-121, swept left by 122; sharp audio onset"
+  },
+  {
+   "frame": 137,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.4,
+   "evidence": "Ball first seen low past the service line at 137; exact landing frame not visible"
+  },
+  {
+   "frame": 145,
+   "type": "hit",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.65,
+   "evidence": "Racket meets ball at left, ball leaves up-court from 147"
+  },
+  {
+   "frame": 178,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.2,
+   "evidence": "Inferred between near return and far groundstroke; ball not visible"
+  },
+  {
+   "frame": 195,
+   "type": "hit",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.6,
+   "evidence": "Far swing at 193-197 with audio onset; ball not visible"
+  },
+  {
+   "frame": 216,
+   "type": "hit",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.7,
+   "evidence": "Net volley, arm fully extended at 215-217; ball then goes to the net"
+  }
+ ],
+ "E02": [
+  {
+   "frame": 122,
+   "type": "hit",
+   "side": "far",
+   "serve": true,
+   "confidence": 0.8,
+   "evidence": "Racket at full reach at 122, through by 123; audio onset"
+  },
+  {
+   "frame": 136,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.45,
+   "evidence": "Audio onset between serve and return; ball not clearly visible"
+  },
+  {
+   "frame": 147,
+   "type": "hit",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.8,
+   "evidence": "Ball and racket head converge at 146-147, racket up at 148; audio onset"
+  },
+  {
+   "frame": 174,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.4,
+   "evidence": "Audio onset before far swing; ball not visible"
+  },
+  {
+   "frame": 194,
+   "type": "hit",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.6,
+   "evidence": "Far racket moves through at 193-196; audio onset"
+  },
+  {
+   "frame": 227,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.45,
+   "evidence": "Audio onset and ball timing between far hit and near hit"
+  },
+  {
+   "frame": 240,
+   "type": "hit",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.8,
+   "evidence": "Ball beside player to 239, racket through at 240-241; loud audio onset"
+  },
+  {
+   "frame": 266,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.3,
+   "evidence": "Isolated audio onset after last hit; ball not visible"
+  }
+ ],
+ "E03": [
+  {
+   "frame": 131,
+   "type": "hit",
+   "side": "far",
+   "serve": true,
+   "confidence": 0.6,
+   "evidence": "Trophy pose at 128-130, follow-through by 133; audio onset"
+  },
+  {
+   "frame": 145,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.3,
+   "evidence": "Inferred between serve and return; ball seen rising only later"
+  },
+  {
+   "frame": 156,
+   "type": "hit",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.8,
+   "evidence": "Racket head and ball adjacent at 155-156, racket up at 157; audio onset"
+  },
+  {
+   "frame": 176,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.35,
+   "evidence": "Audio onset before far swing; ball not visible"
+  },
+  {
+   "frame": 192,
+   "type": "hit",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.6,
+   "evidence": "Far swing at 190-194; audio onset"
+  },
+  {
+   "frame": 214,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.25,
+   "evidence": "Inferred between far hit and near hit"
+  },
+  {
+   "frame": 225,
+   "type": "hit",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.8,
+   "evidence": "Racket at left at 223-225, up at 226; audio onset"
+  }
+ ],
+ "E04": [
+  {
+   "frame": 124,
+   "type": "hit",
+   "side": "far",
+   "serve": true,
+   "confidence": 0.7,
+   "evidence": "Racket high at 122-124, body through by 127; audio onset"
+  },
+  {
+   "frame": 137,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.45,
+   "evidence": "Ball spot near the service line at 137-139; weak audio onset"
+  },
+  {
+   "frame": 146,
+   "type": "hit",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.8,
+   "evidence": "Racket head beside ball at 146; audio onset"
+  },
+  {
+   "frame": 170,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.4,
+   "evidence": "Audio onset before far swing; ball not visible"
+  },
+  {
+   "frame": 183,
+   "type": "hit",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.55,
+   "evidence": "Far posture changes at 183-184; audio onset"
+  },
+  {
+   "frame": 225,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.4,
+   "evidence": "Audio onset as near player runs in; ball not clearly visible"
+  },
+  {
+   "frame": 231,
+   "type": "hit",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.75,
+   "evidence": "Forward swing at 230-232; loud audio onset"
+  },
+  {
+   "frame": 244,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.35,
+   "evidence": "Audio onset after last hit; ball not visible"
+  }
+ ],
+ "E05": [
+  {
+   "frame": 115,
+   "type": "hit",
+   "side": "near",
+   "serve": true,
+   "confidence": 0.8,
+   "evidence": "Falling toss at 113-114 meets racket at 115; audio onset"
+  },
+  {
+   "frame": 126,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.3,
+   "evidence": "Inferred shortly before the return"
+  },
+  {
+   "frame": 130,
+   "type": "hit",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.6,
+   "evidence": "Stretched far return at 126-131; audio onset"
+  },
+  {
+   "frame": 180,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.35,
+   "evidence": "Ball descending past 171-179, played at 186; weak audio onset"
+  },
+  {
+   "frame": 186,
+   "type": "hit",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.8,
+   "evidence": "Racket sweeps through at 185-187; audio onset"
+  },
+  {
+   "frame": 200,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.2,
+   "evidence": "Ball crosses net near 193, not returned; landing not visible"
+  }
+ ],
+ "E06": [
+  {
+   "frame": 75,
+   "type": "hit",
+   "side": "far",
+   "serve": true,
+   "confidence": 0.85,
+   "evidence": "Racket at full reach at 75; audio onset one frame later"
+  },
+  {
+   "frame": 87,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.8,
+   "evidence": "Tracked ball falls 6 px/frame to 87, then about 1 px/frame"
+  },
+  {
+   "frame": 95,
+   "type": "hit",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.9,
+   "evidence": "Ball meets racket at 94-95, reverses; audio onset"
+  },
+  {
+   "frame": 109,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.4,
+   "evidence": "Tracked ball rising to 108 near far baseline; extrapolated"
+  },
+  {
+   "frame": 121,
+   "type": "hit",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.65,
+   "evidence": "Far swing; audio onset"
+  },
+  {
+   "frame": 148,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.65,
+   "evidence": "Tracked descent ends at 147-149"
+  },
+  {
+   "frame": 157,
+   "type": "hit",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.9,
+   "evidence": "Ball reverses at 157-158; audio onset"
+  },
+  {
+   "frame": 173,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.35,
+   "evidence": "Extrapolated from tracked flight to 167"
+  },
+  {
+   "frame": 187,
+   "type": "hit",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.7,
+   "evidence": "Racket extended at 186-187; audio onset"
+  },
+  {
+   "frame": 207,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.3,
+   "evidence": "Inferred between far hit and near hit"
+  },
+  {
+   "frame": 218,
+   "type": "hit",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.8,
+   "evidence": "Ball at player to 217, leaving across court after; audio onset. Ball then ends at the net"
+  }
+ ],
+ "E07": [
+  {
+   "frame": 109,
+   "type": "hit",
+   "side": "near",
+   "serve": true,
+   "confidence": 0.9,
+   "evidence": "Falling toss meets racket at 108-109; audio onset"
+  },
+  {
+   "frame": 122,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.5,
+   "evidence": "Audio onset at expected serve landing time; ball faint"
+  },
+  {
+   "frame": 128,
+   "type": "hit",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.65,
+   "evidence": "Slice return, racket through at 126-128; audio onset"
+  },
+  {
+   "frame": 158,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.85,
+   "evidence": "Ball falls visibly 153-156, flat path from 158; audio onset"
+  },
+  {
+   "frame": 167,
+   "type": "hit",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.8,
+   "evidence": "Racket up at 167-168, lob leaves upward; audio onset"
+  },
+  {
+   "frame": 203,
+   "type": "hit",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.85,
+   "evidence": "Overhead: ball meets racket at 202-203; audio onset"
+  },
+  {
+   "frame": 207,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.55,
+   "evidence": "Ball seen past bounce from 211; audio onset"
+  }
+ ],
+ "E08": [
+  {
+   "frame": 98,
+   "type": "hit",
+   "side": "near",
+   "serve": true,
+   "confidence": 0.8,
+   "evidence": "Racket up at 97-98; audio onset"
+  },
+  {
+   "frame": 112,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.3,
+   "evidence": "Inferred between serve and return"
+  },
+  {
+   "frame": 120,
+   "type": "hit",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.75,
+   "evidence": "Racket passes from right to high left at 119-120; audio onset"
+  },
+  {
+   "frame": 143,
+   "type": "bounce",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.45,
+   "evidence": "Weak audio onset; ball seen rising by 149"
+  },
+  {
+   "frame": 152,
+   "type": "hit",
+   "side": "near",
+   "serve": false,
+   "confidence": 0.75,
+   "evidence": "Ball beside player at 149, swing through at 152-153; audio onset"
+  },
+  {
+   "frame": 180,
+   "type": "bounce",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.4,
+   "evidence": "Weak audio onset before far swing; ball not visible"
+  },
+  {
+   "frame": 185,
+   "type": "hit",
+   "side": "far",
+   "serve": false,
+   "confidence": 0.75,
+   "evidence": "Racket up and across at 185-187; strong audio onset"
+  }
+ ]
+}

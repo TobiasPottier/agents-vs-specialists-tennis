@@ -1,0 +1,1631 @@
+method,input,clip,frame,type
+AdaSpot-b,144p,E01,121,hit
+AdaSpot-b,144p,E01,137,bounce
+AdaSpot-b,144p,E01,147,hit
+AdaSpot-b,144p,E02,122,hit
+AdaSpot-b,144p,E05,114,hit
+AdaSpot-b,144p,E05,132,hit
+AdaSpot-b,144p,E05,186,hit
+AdaSpot-b,144p,E06,75,hit
+AdaSpot-b,144p,E06,84,bounce
+AdaSpot-b,144p,E06,86,bounce
+AdaSpot-b,144p,E06,94,hit
+AdaSpot-b,144p,E06,134,bounce
+AdaSpot-b,144p,E06,144,bounce
+AdaSpot-b,144p,E06,147,bounce
+AdaSpot-b,144p,E06,156,hit
+AdaSpot-b,144p,E06,173,bounce
+AdaSpot-b,144p,E06,186,hit
+AdaSpot-b,144p,E06,218,hit
+AdaSpot-b,144p,E07,108,hit
+AdaSpot-b,144p,E07,126,hit
+AdaSpot-b,144p,E07,128,hit
+AdaSpot-b,144p,E07,157,bounce
+AdaSpot-b,144p,E07,166,hit
+AdaSpot-b,144p,E07,211,bounce
+AdaSpot-b,144p,E08,151,hit
+AdaSpot-s,144p,E01,120,hit
+AdaSpot-s,144p,E01,137,bounce
+AdaSpot-s,144p,E01,147,hit
+AdaSpot-s,144p,E01,196,hit
+AdaSpot-s,144p,E01,198,hit
+AdaSpot-s,144p,E01,217,hit
+AdaSpot-s,144p,E02,122,hit
+AdaSpot-s,144p,E02,147,hit
+AdaSpot-s,144p,E02,194,hit
+AdaSpot-s,144p,E02,246,bounce
+AdaSpot-s,144p,E03,178,bounce
+AdaSpot-s,144p,E03,191,hit
+AdaSpot-s,144p,E05,114,hit
+AdaSpot-s,144p,E05,132,hit
+AdaSpot-s,144p,E05,146,hit
+AdaSpot-s,144p,E05,171,bounce
+AdaSpot-s,144p,E05,186,hit
+AdaSpot-s,144p,E06,75,hit
+AdaSpot-s,144p,E06,86,bounce
+AdaSpot-s,144p,E06,94,hit
+AdaSpot-s,144p,E06,147,bounce
+AdaSpot-s,144p,E06,156,hit
+AdaSpot-s,144p,E06,173,bounce
+AdaSpot-s,144p,E06,186,hit
+AdaSpot-s,144p,E06,200,hit
+AdaSpot-s,144p,E06,204,hit
+AdaSpot-s,144p,E06,207,bounce
+AdaSpot-s,144p,E06,217,hit
+AdaSpot-s,144p,E06,219,hit
+AdaSpot-s,144p,E07,108,hit
+AdaSpot-s,144p,E07,117,bounce
+AdaSpot-s,144p,E07,125,hit
+AdaSpot-s,144p,E07,157,bounce
+AdaSpot-s,144p,E07,166,hit
+AdaSpot-s,144p,E07,202,hit
+AdaSpot-s,144p,E07,211,bounce
+AdaSpot-s,144p,E08,118,hit
+AdaSpot-s,144p,E08,184,hit
+T-DEED-b,144p,E01,121,hit
+T-DEED-b,144p,E01,132,bounce
+T-DEED-b,144p,E01,137,bounce
+T-DEED-b,144p,E01,146,hit
+T-DEED-b,144p,E01,165,bounce
+T-DEED-b,144p,E01,174,hit
+T-DEED-b,144p,E01,203,hit
+T-DEED-b,144p,E01,219,hit
+T-DEED-b,144p,E02,123,hit
+T-DEED-b,144p,E02,133,bounce
+T-DEED-b,144p,E02,136,bounce
+T-DEED-b,144p,E02,147,hit
+T-DEED-b,144p,E02,168,bounce
+T-DEED-b,144p,E02,174,bounce
+T-DEED-b,144p,E02,177,bounce
+T-DEED-b,144p,E02,181,bounce
+T-DEED-b,144p,E02,184,bounce
+T-DEED-b,144p,E02,195,hit
+T-DEED-b,144p,E02,224,bounce
+T-DEED-b,144p,E02,227,bounce
+T-DEED-b,144p,E02,231,bounce
+T-DEED-b,144p,E02,234,bounce
+T-DEED-b,144p,E02,239,hit
+T-DEED-b,144p,E02,244,hit
+T-DEED-b,144p,E02,270,bounce
+T-DEED-b,144p,E02,273,bounce
+T-DEED-b,144p,E03,155,hit
+T-DEED-b,144p,E03,177,bounce
+T-DEED-b,144p,E03,190,hit
+T-DEED-b,144p,E03,193,hit
+T-DEED-b,144p,E04,146,hit
+T-DEED-b,144p,E04,180,hit
+T-DEED-b,144p,E04,183,hit
+T-DEED-b,144p,E04,245,hit
+T-DEED-b,144p,E04,269,bounce
+T-DEED-b,144p,E05,114,hit
+T-DEED-b,144p,E05,121,bounce
+T-DEED-b,144p,E05,124,bounce
+T-DEED-b,144p,E05,132,hit
+T-DEED-b,144p,E05,134,hit
+T-DEED-b,144p,E05,167,bounce
+T-DEED-b,144p,E05,170,bounce
+T-DEED-b,144p,E05,173,bounce
+T-DEED-b,144p,E05,176,bounce
+T-DEED-b,144p,E05,187,hit
+T-DEED-b,144p,E05,196,bounce
+T-DEED-b,144p,E05,201,bounce
+T-DEED-b,144p,E06,75,hit
+T-DEED-b,144p,E06,85,bounce
+T-DEED-b,144p,E06,94,hit
+T-DEED-b,144p,E06,120,bounce
+T-DEED-b,144p,E06,120,hit
+T-DEED-b,144p,E06,123,hit
+T-DEED-b,144p,E06,125,bounce
+T-DEED-b,144p,E06,128,bounce
+T-DEED-b,144p,E06,147,bounce
+T-DEED-b,144p,E06,149,hit
+T-DEED-b,144p,E06,156,hit
+T-DEED-b,144p,E06,174,bounce
+T-DEED-b,144p,E06,177,bounce
+T-DEED-b,144p,E06,183,bounce
+T-DEED-b,144p,E06,186,hit
+T-DEED-b,144p,E06,206,bounce
+T-DEED-b,144p,E06,218,hit
+T-DEED-b,144p,E07,108,hit
+T-DEED-b,144p,E07,118,bounce
+T-DEED-b,144p,E07,125,hit
+T-DEED-b,144p,E07,127,hit
+T-DEED-b,144p,E07,157,bounce
+T-DEED-b,144p,E07,166,hit
+T-DEED-b,144p,E07,202,hit
+T-DEED-b,144p,E07,207,bounce
+T-DEED-b,144p,E07,210,bounce
+T-DEED-b,144p,E08,97,hit
+T-DEED-b,144p,E08,106,bounce
+T-DEED-b,144p,E08,108,bounce
+T-DEED-b,144p,E08,117,hit
+T-DEED-b,144p,E08,138,bounce
+T-DEED-b,144p,E08,141,bounce
+T-DEED-b,144p,E08,144,bounce
+T-DEED-b,144p,E08,151,hit
+T-DEED-b,144p,E08,168,bounce
+T-DEED-b,144p,E08,171,bounce
+T-DEED-b,144p,E08,174,bounce
+T-DEED-b,144p,E08,181,hit
+T-DEED-b,144p,E08,183,hit
+T-DEED-b,144p,E08,185,hit
+T-DEED-b,144p,E08,200,bounce
+T-DEED-b,144p,E08,203,bounce
+T-DEED-b,144p,E08,206,bounce
+AdaSpot-b,1080p,E01,121,hit
+AdaSpot-b,1080p,E01,137,bounce
+AdaSpot-b,1080p,E01,146,hit
+AdaSpot-b,1080p,E01,180,bounce
+AdaSpot-b,1080p,E01,201,hit
+AdaSpot-b,1080p,E01,216,hit
+AdaSpot-b,1080p,E02,122,hit
+AdaSpot-b,1080p,E02,135,bounce
+AdaSpot-b,1080p,E02,147,hit
+AdaSpot-b,1080p,E02,189,bounce
+AdaSpot-b,1080p,E02,193,hit
+AdaSpot-b,1080p,E02,231,bounce
+AdaSpot-b,1080p,E02,239,hit
+AdaSpot-b,1080p,E02,268,bounce
+AdaSpot-b,1080p,E03,131,hit
+AdaSpot-b,1080p,E03,147,bounce
+AdaSpot-b,1080p,E03,155,hit
+AdaSpot-b,1080p,E03,180,bounce
+AdaSpot-b,1080p,E03,181,bounce
+AdaSpot-b,1080p,E03,192,hit
+AdaSpot-b,1080p,E03,215,bounce
+AdaSpot-b,1080p,E03,225,hit
+AdaSpot-b,1080p,E04,124,hit
+AdaSpot-b,1080p,E04,137,bounce
+AdaSpot-b,1080p,E04,146,hit
+AdaSpot-b,1080p,E04,169,bounce
+AdaSpot-b,1080p,E04,182,hit
+AdaSpot-b,1080p,E04,222,bounce
+AdaSpot-b,1080p,E04,241,hit
+AdaSpot-b,1080p,E04,265,bounce
+AdaSpot-b,1080p,E05,114,hit
+AdaSpot-b,1080p,E05,123,bounce
+AdaSpot-b,1080p,E05,132,hit
+AdaSpot-b,1080p,E05,173,bounce
+AdaSpot-b,1080p,E05,187,hit
+AdaSpot-b,1080p,E05,200,bounce
+AdaSpot-b,1080p,E06,75,hit
+AdaSpot-b,1080p,E06,86,bounce
+AdaSpot-b,1080p,E06,94,hit
+AdaSpot-b,1080p,E06,118,bounce
+AdaSpot-b,1080p,E06,121,hit
+AdaSpot-b,1080p,E06,147,bounce
+AdaSpot-b,1080p,E06,156,hit
+AdaSpot-b,1080p,E06,178,bounce
+AdaSpot-b,1080p,E06,186,hit
+AdaSpot-b,1080p,E06,205,bounce
+AdaSpot-b,1080p,E06,218,hit
+AdaSpot-b,1080p,E07,108,hit
+AdaSpot-b,1080p,E07,120,bounce
+AdaSpot-b,1080p,E07,128,hit
+AdaSpot-b,1080p,E07,157,bounce
+AdaSpot-b,1080p,E07,166,hit
+AdaSpot-b,1080p,E07,203,hit
+AdaSpot-b,1080p,E07,209,bounce
+AdaSpot-b,1080p,E08,96,hit
+AdaSpot-b,1080p,E08,108,bounce
+AdaSpot-b,1080p,E08,118,hit
+AdaSpot-b,1080p,E08,141,bounce
+AdaSpot-b,1080p,E08,150,hit
+AdaSpot-b,1080p,E08,172,bounce
+AdaSpot-b,1080p,E08,184,hit
+AdaSpot-b,1080p,E08,203,bounce
+AdaSpot-b,1080p,E08,205,bounce
+AdaSpot-b,1080p,E08,207,bounce
+AdaSpot-s,1080p,E01,121,hit
+AdaSpot-s,1080p,E01,137,bounce
+AdaSpot-s,1080p,E01,147,hit
+AdaSpot-s,1080p,E01,180,bounce
+AdaSpot-s,1080p,E01,195,hit
+AdaSpot-s,1080p,E01,201,hit
+AdaSpot-s,1080p,E01,217,hit
+AdaSpot-s,1080p,E01,229,bounce
+AdaSpot-s,1080p,E01,249,bounce
+AdaSpot-s,1080p,E02,122,hit
+AdaSpot-s,1080p,E02,135,bounce
+AdaSpot-s,1080p,E02,147,hit
+AdaSpot-s,1080p,E02,189,bounce
+AdaSpot-s,1080p,E02,194,hit
+AdaSpot-s,1080p,E02,231,bounce
+AdaSpot-s,1080p,E02,240,hit
+AdaSpot-s,1080p,E02,268,bounce
+AdaSpot-s,1080p,E03,131,hit
+AdaSpot-s,1080p,E03,147,bounce
+AdaSpot-s,1080p,E03,156,hit
+AdaSpot-s,1080p,E03,180,bounce
+AdaSpot-s,1080p,E03,181,bounce
+AdaSpot-s,1080p,E03,192,hit
+AdaSpot-s,1080p,E03,216,bounce
+AdaSpot-s,1080p,E03,225,hit
+AdaSpot-s,1080p,E04,124,hit
+AdaSpot-s,1080p,E04,137,bounce
+AdaSpot-s,1080p,E04,146,hit
+AdaSpot-s,1080p,E04,169,bounce
+AdaSpot-s,1080p,E04,182,hit
+AdaSpot-s,1080p,E04,222,bounce
+AdaSpot-s,1080p,E04,241,hit
+AdaSpot-s,1080p,E04,265,bounce
+AdaSpot-s,1080p,E05,114,hit
+AdaSpot-s,1080p,E05,123,bounce
+AdaSpot-s,1080p,E05,131,hit
+AdaSpot-s,1080p,E05,173,bounce
+AdaSpot-s,1080p,E05,187,hit
+AdaSpot-s,1080p,E05,200,bounce
+AdaSpot-s,1080p,E06,75,hit
+AdaSpot-s,1080p,E06,86,bounce
+AdaSpot-s,1080p,E06,94,hit
+AdaSpot-s,1080p,E06,118,bounce
+AdaSpot-s,1080p,E06,121,hit
+AdaSpot-s,1080p,E06,147,bounce
+AdaSpot-s,1080p,E06,157,hit
+AdaSpot-s,1080p,E06,178,bounce
+AdaSpot-s,1080p,E06,186,hit
+AdaSpot-s,1080p,E06,205,bounce
+AdaSpot-s,1080p,E06,218,hit
+AdaSpot-s,1080p,E07,108,hit
+AdaSpot-s,1080p,E07,120,bounce
+AdaSpot-s,1080p,E07,127,hit
+AdaSpot-s,1080p,E07,157,bounce
+AdaSpot-s,1080p,E07,166,hit
+AdaSpot-s,1080p,E07,203,hit
+AdaSpot-s,1080p,E07,209,bounce
+AdaSpot-s,1080p,E08,96,hit
+AdaSpot-s,1080p,E08,108,bounce
+AdaSpot-s,1080p,E08,118,hit
+AdaSpot-s,1080p,E08,141,bounce
+AdaSpot-s,1080p,E08,150,hit
+AdaSpot-s,1080p,E08,172,bounce
+AdaSpot-s,1080p,E08,184,hit
+AdaSpot-s,1080p,E08,204,bounce
+AdaSpot-s,1080p,E08,206,bounce
+AdaSpot-s,1080p,E08,208,bounce
+T-DEED-b,1080p,E01,121,hit
+T-DEED-b,1080p,E01,137,bounce
+T-DEED-b,1080p,E01,146,hit
+T-DEED-b,1080p,E01,148,hit
+T-DEED-b,1080p,E01,180,bounce
+T-DEED-b,1080p,E01,200,hit
+T-DEED-b,1080p,E01,217,hit
+T-DEED-b,1080p,E02,122,hit
+T-DEED-b,1080p,E02,135,bounce
+T-DEED-b,1080p,E02,147,hit
+T-DEED-b,1080p,E02,189,bounce
+T-DEED-b,1080p,E02,193,hit
+T-DEED-b,1080p,E02,230,bounce
+T-DEED-b,1080p,E02,240,hit
+T-DEED-b,1080p,E02,268,bounce
+T-DEED-b,1080p,E03,131,hit
+T-DEED-b,1080p,E03,133,hit
+T-DEED-b,1080p,E03,145,bounce
+T-DEED-b,1080p,E03,147,bounce
+T-DEED-b,1080p,E03,155,hit
+T-DEED-b,1080p,E03,180,bounce
+T-DEED-b,1080p,E03,192,hit
+T-DEED-b,1080p,E03,215,bounce
+T-DEED-b,1080p,E03,225,hit
+T-DEED-b,1080p,E04,124,hit
+T-DEED-b,1080p,E04,137,bounce
+T-DEED-b,1080p,E04,146,hit
+T-DEED-b,1080p,E04,170,bounce
+T-DEED-b,1080p,E04,180,hit
+T-DEED-b,1080p,E04,182,hit
+T-DEED-b,1080p,E04,184,hit
+T-DEED-b,1080p,E04,222,bounce
+T-DEED-b,1080p,E04,241,hit
+T-DEED-b,1080p,E04,265,bounce
+T-DEED-b,1080p,E05,114,hit
+T-DEED-b,1080p,E05,123,bounce
+T-DEED-b,1080p,E05,132,hit
+T-DEED-b,1080p,E05,173,bounce
+T-DEED-b,1080p,E05,187,hit
+T-DEED-b,1080p,E05,200,bounce
+T-DEED-b,1080p,E06,75,hit
+T-DEED-b,1080p,E06,86,bounce
+T-DEED-b,1080p,E06,94,hit
+T-DEED-b,1080p,E06,118,bounce
+T-DEED-b,1080p,E06,121,hit
+T-DEED-b,1080p,E06,147,bounce
+T-DEED-b,1080p,E06,155,hit
+T-DEED-b,1080p,E06,157,hit
+T-DEED-b,1080p,E06,178,bounce
+T-DEED-b,1080p,E06,186,hit
+T-DEED-b,1080p,E06,205,bounce
+T-DEED-b,1080p,E06,218,hit
+T-DEED-b,1080p,E07,108,hit
+T-DEED-b,1080p,E07,120,bounce
+T-DEED-b,1080p,E07,127,hit
+T-DEED-b,1080p,E07,157,bounce
+T-DEED-b,1080p,E07,166,hit
+T-DEED-b,1080p,E07,201,hit
+T-DEED-b,1080p,E07,203,hit
+T-DEED-b,1080p,E07,209,bounce
+T-DEED-b,1080p,E08,96,hit
+T-DEED-b,1080p,E08,108,bounce
+T-DEED-b,1080p,E08,117,hit
+T-DEED-b,1080p,E08,119,hit
+T-DEED-b,1080p,E08,139,bounce
+T-DEED-b,1080p,E08,141,bounce
+T-DEED-b,1080p,E08,150,hit
+T-DEED-b,1080p,E08,172,bounce
+T-DEED-b,1080p,E08,184,hit
+T-DEED-b,1080p,E08,204,bounce
+T-DEED-b,1080p,E08,206,bounce
+T-DEED-b,1080p,E08,209,bounce
+E2E-Spot 800MF,1080p,E01,121,hit
+E2E-Spot 800MF,1080p,E01,137,bounce
+E2E-Spot 800MF,1080p,E01,146,hit
+E2E-Spot 800MF,1080p,E01,180,bounce
+E2E-Spot 800MF,1080p,E01,200,hit
+E2E-Spot 800MF,1080p,E01,215,hit
+E2E-Spot 800MF,1080p,E02,122,hit
+E2E-Spot 800MF,1080p,E02,135,bounce
+E2E-Spot 800MF,1080p,E02,147,hit
+E2E-Spot 800MF,1080p,E02,189,bounce
+E2E-Spot 800MF,1080p,E02,193,hit
+E2E-Spot 800MF,1080p,E02,230,bounce
+E2E-Spot 800MF,1080p,E02,240,hit
+E2E-Spot 800MF,1080p,E02,268,bounce
+E2E-Spot 800MF,1080p,E03,131,hit
+E2E-Spot 800MF,1080p,E03,147,bounce
+E2E-Spot 800MF,1080p,E03,155,hit
+E2E-Spot 800MF,1080p,E03,180,bounce
+E2E-Spot 800MF,1080p,E03,192,hit
+E2E-Spot 800MF,1080p,E03,216,bounce
+E2E-Spot 800MF,1080p,E03,225,hit
+E2E-Spot 800MF,1080p,E04,124,hit
+E2E-Spot 800MF,1080p,E04,137,bounce
+E2E-Spot 800MF,1080p,E04,146,hit
+E2E-Spot 800MF,1080p,E04,169,bounce
+E2E-Spot 800MF,1080p,E04,184,hit
+E2E-Spot 800MF,1080p,E04,222,bounce
+E2E-Spot 800MF,1080p,E04,241,hit
+E2E-Spot 800MF,1080p,E04,265,bounce
+E2E-Spot 800MF,1080p,E05,114,hit
+E2E-Spot 800MF,1080p,E05,123,bounce
+E2E-Spot 800MF,1080p,E05,132,hit
+E2E-Spot 800MF,1080p,E05,173,bounce
+E2E-Spot 800MF,1080p,E05,187,hit
+E2E-Spot 800MF,1080p,E05,200,bounce
+E2E-Spot 800MF,1080p,E06,75,hit
+E2E-Spot 800MF,1080p,E06,86,bounce
+E2E-Spot 800MF,1080p,E06,94,hit
+E2E-Spot 800MF,1080p,E06,118,bounce
+E2E-Spot 800MF,1080p,E06,121,hit
+E2E-Spot 800MF,1080p,E06,147,bounce
+E2E-Spot 800MF,1080p,E06,157,hit
+E2E-Spot 800MF,1080p,E06,178,bounce
+E2E-Spot 800MF,1080p,E06,186,hit
+E2E-Spot 800MF,1080p,E06,205,bounce
+E2E-Spot 800MF,1080p,E06,218,hit
+E2E-Spot 800MF,1080p,E07,108,hit
+E2E-Spot 800MF,1080p,E07,120,bounce
+E2E-Spot 800MF,1080p,E07,128,hit
+E2E-Spot 800MF,1080p,E07,157,bounce
+E2E-Spot 800MF,1080p,E07,166,hit
+E2E-Spot 800MF,1080p,E07,202,hit
+E2E-Spot 800MF,1080p,E07,209,bounce
+E2E-Spot 800MF,1080p,E08,96,hit
+E2E-Spot 800MF,1080p,E08,108,bounce
+E2E-Spot 800MF,1080p,E08,118,hit
+E2E-Spot 800MF,1080p,E08,141,bounce
+E2E-Spot 800MF,1080p,E08,150,hit
+E2E-Spot 800MF,1080p,E08,171,bounce
+E2E-Spot 800MF,1080p,E08,184,hit
+E2E-Spot 800MF,1080p,E08,206,bounce
+E2E-Spot 200MF,1080p,E01,121,hit
+E2E-Spot 200MF,1080p,E01,137,bounce
+E2E-Spot 200MF,1080p,E01,147,hit
+E2E-Spot 200MF,1080p,E01,179,bounce
+E2E-Spot 200MF,1080p,E01,200,hit
+E2E-Spot 200MF,1080p,E01,217,hit
+E2E-Spot 200MF,1080p,E02,122,hit
+E2E-Spot 200MF,1080p,E02,135,bounce
+E2E-Spot 200MF,1080p,E02,147,hit
+E2E-Spot 200MF,1080p,E02,189,bounce
+E2E-Spot 200MF,1080p,E02,231,bounce
+E2E-Spot 200MF,1080p,E02,240,hit
+E2E-Spot 200MF,1080p,E02,268,bounce
+E2E-Spot 200MF,1080p,E03,131,hit
+E2E-Spot 200MF,1080p,E03,147,bounce
+E2E-Spot 200MF,1080p,E03,155,hit
+E2E-Spot 200MF,1080p,E03,180,bounce
+E2E-Spot 200MF,1080p,E03,192,hit
+E2E-Spot 200MF,1080p,E03,216,bounce
+E2E-Spot 200MF,1080p,E03,225,hit
+E2E-Spot 200MF,1080p,E04,124,hit
+E2E-Spot 200MF,1080p,E04,137,bounce
+E2E-Spot 200MF,1080p,E04,146,hit
+E2E-Spot 200MF,1080p,E04,169,bounce
+E2E-Spot 200MF,1080p,E04,181,hit
+E2E-Spot 200MF,1080p,E04,184,hit
+E2E-Spot 200MF,1080p,E04,222,bounce
+E2E-Spot 200MF,1080p,E04,242,hit
+E2E-Spot 200MF,1080p,E04,265,bounce
+E2E-Spot 200MF,1080p,E05,114,hit
+E2E-Spot 200MF,1080p,E05,123,bounce
+E2E-Spot 200MF,1080p,E05,132,hit
+E2E-Spot 200MF,1080p,E05,173,bounce
+E2E-Spot 200MF,1080p,E05,187,hit
+E2E-Spot 200MF,1080p,E05,200,bounce
+E2E-Spot 200MF,1080p,E06,75,hit
+E2E-Spot 200MF,1080p,E06,86,bounce
+E2E-Spot 200MF,1080p,E06,94,hit
+E2E-Spot 200MF,1080p,E06,118,bounce
+E2E-Spot 200MF,1080p,E06,121,hit
+E2E-Spot 200MF,1080p,E06,147,bounce
+E2E-Spot 200MF,1080p,E06,157,hit
+E2E-Spot 200MF,1080p,E06,178,bounce
+E2E-Spot 200MF,1080p,E06,186,hit
+E2E-Spot 200MF,1080p,E06,205,bounce
+E2E-Spot 200MF,1080p,E06,218,hit
+E2E-Spot 200MF,1080p,E07,108,hit
+E2E-Spot 200MF,1080p,E07,120,bounce
+E2E-Spot 200MF,1080p,E07,128,hit
+E2E-Spot 200MF,1080p,E07,157,bounce
+E2E-Spot 200MF,1080p,E07,167,hit
+E2E-Spot 200MF,1080p,E07,203,hit
+E2E-Spot 200MF,1080p,E07,209,bounce
+E2E-Spot 200MF,1080p,E08,96,hit
+E2E-Spot 200MF,1080p,E08,108,bounce
+E2E-Spot 200MF,1080p,E08,118,hit
+E2E-Spot 200MF,1080p,E08,141,bounce
+E2E-Spot 200MF,1080p,E08,150,hit
+E2E-Spot 200MF,1080p,E08,172,bounce
+E2E-Spot 200MF,1080p,E08,184,hit
+E2E-Spot 200MF,1080p,E08,205,bounce
+Astra R1,"144p, sound",E01,0,bounce
+Astra R1,"144p, sound",E01,18,bounce
+Astra R1,"144p, sound",E01,37,bounce
+Astra R1,"144p, sound",E01,56,bounce
+Astra R1,"144p, sound",E01,120,hit
+Astra R1,"144p, sound",E01,136,bounce
+Astra R1,"144p, sound",E01,146,hit
+Astra R1,"144p, sound",E01,180,bounce
+Astra R1,"144p, sound",E01,195,hit
+Astra R1,"144p, sound",E01,215,hit
+Astra R1,"144p, sound",E01,224,bounce
+Astra R1,"144p, sound",E02,122,hit
+Astra R1,"144p, sound",E02,138,bounce
+Astra R1,"144p, sound",E02,147,hit
+Astra R1,"144p, sound",E02,181,bounce
+Astra R1,"144p, sound",E02,194,hit
+Astra R1,"144p, sound",E02,231,bounce
+Astra R1,"144p, sound",E02,241,hit
+Astra R1,"144p, sound",E02,267,bounce
+Astra R1,"144p, sound",E03,132,hit
+Astra R1,"144p, sound",E03,149,bounce
+Astra R1,"144p, sound",E03,156,hit
+Astra R1,"144p, sound",E03,182,bounce
+Astra R1,"144p, sound",E03,193,hit
+Astra R1,"144p, sound",E03,217,bounce
+Astra R1,"144p, sound",E03,225,hit
+Astra R1,"144p, sound",E04,125,hit
+Astra R1,"144p, sound",E04,142,bounce
+Astra R1,"144p, sound",E04,147,hit
+Astra R1,"144p, sound",E04,171,bounce
+Astra R1,"144p, sound",E04,184,hit
+Astra R1,"144p, sound",E04,224,bounce
+Astra R1,"144p, sound",E04,245,hit
+Astra R1,"144p, sound",E04,267,bounce
+Astra R1,"144p, sound",E05,45,bounce
+Astra R1,"144p, sound",E05,61,bounce
+Astra R1,"144p, sound",E05,115,hit
+Astra R1,"144p, sound",E05,126,bounce
+Astra R1,"144p, sound",E05,132,hit
+Astra R1,"144p, sound",E05,175,bounce
+Astra R1,"144p, sound",E05,186,hit
+Astra R1,"144p, sound",E05,208,bounce
+Astra R1,"144p, sound",E06,74,hit
+Astra R1,"144p, sound",E06,86,bounce
+Astra R1,"144p, sound",E06,94,hit
+Astra R1,"144p, sound",E06,112,bounce
+Astra R1,"144p, sound",E06,120,hit
+Astra R1,"144p, sound",E06,147,bounce
+Astra R1,"144p, sound",E06,156,hit
+Astra R1,"144p, sound",E06,176,bounce
+Astra R1,"144p, sound",E06,186,hit
+Astra R1,"144p, sound",E06,205,bounce
+Astra R1,"144p, sound",E06,217,hit
+Astra R1,"144p, sound",E06,240,bounce
+Astra R1,"144p, sound",E06,254,bounce
+Astra R1,"144p, sound",E07,9,bounce
+Astra R1,"144p, sound",E07,23,bounce
+Astra R1,"144p, sound",E07,38,bounce
+Astra R1,"144p, sound",E07,53,bounce
+Astra R1,"144p, sound",E07,108,hit
+Astra R1,"144p, sound",E07,121,bounce
+Astra R1,"144p, sound",E07,128,hit
+Astra R1,"144p, sound",E07,157,bounce
+Astra R1,"144p, sound",E07,167,hit
+Astra R1,"144p, sound",E07,203,hit
+Astra R1,"144p, sound",E07,211,bounce
+Astra R1,"144p, sound",E08,3,bounce
+Astra R1,"144p, sound",E08,16,bounce
+Astra R1,"144p, sound",E08,97,hit
+Astra R1,"144p, sound",E08,110,bounce
+Astra R1,"144p, sound",E08,119,hit
+Astra R1,"144p, sound",E08,143,bounce
+Astra R1,"144p, sound",E08,151,hit
+Astra R1,"144p, sound",E08,172,bounce
+Astra R1,"144p, sound",E08,185,hit
+Astra R1,"144p, sound",E08,206,bounce
+Astra R2,"144p, sound",E01,1,bounce
+Astra R2,"144p, sound",E01,18,bounce
+Astra R2,"144p, sound",E01,37,bounce
+Astra R2,"144p, sound",E01,56,bounce
+Astra R2,"144p, sound",E01,120,hit
+Astra R2,"144p, sound",E01,134,bounce
+Astra R2,"144p, sound",E01,146,hit
+Astra R2,"144p, sound",E01,180,bounce
+Astra R2,"144p, sound",E01,195,hit
+Astra R2,"144p, sound",E01,216,hit
+Astra R2,"144p, sound",E02,122,hit
+Astra R2,"144p, sound",E02,138,bounce
+Astra R2,"144p, sound",E02,147,hit
+Astra R2,"144p, sound",E02,176,bounce
+Astra R2,"144p, sound",E02,193,hit
+Astra R2,"144p, sound",E02,225,bounce
+Astra R2,"144p, sound",E02,240,hit
+Astra R2,"144p, sound",E02,266,bounce
+Astra R2,"144p, sound",E03,132,hit
+Astra R2,"144p, sound",E03,148,bounce
+Astra R2,"144p, sound",E03,156,hit
+Astra R2,"144p, sound",E03,182,bounce
+Astra R2,"144p, sound",E03,193,hit
+Astra R2,"144p, sound",E03,213,bounce
+Astra R2,"144p, sound",E03,225,hit
+Astra R2,"144p, sound",E03,244,bounce
+Astra R2,"144p, sound",E04,125,hit
+Astra R2,"144p, sound",E04,138,bounce
+Astra R2,"144p, sound",E04,147,hit
+Astra R2,"144p, sound",E04,170,bounce
+Astra R2,"144p, sound",E04,183,hit
+Astra R2,"144p, sound",E04,224,bounce
+Astra R2,"144p, sound",E04,243,hit
+Astra R2,"144p, sound",E04,265,bounce
+Astra R2,"144p, sound",E05,45,bounce
+Astra R2,"144p, sound",E05,61,bounce
+Astra R2,"144p, sound",E05,114,hit
+Astra R2,"144p, sound",E05,124,bounce
+Astra R2,"144p, sound",E05,131,hit
+Astra R2,"144p, sound",E05,174,bounce
+Astra R2,"144p, sound",E05,187,hit
+Astra R2,"144p, sound",E05,215,bounce
+Astra R2,"144p, sound",E06,75,hit
+Astra R2,"144p, sound",E06,85,bounce
+Astra R2,"144p, sound",E06,95,hit
+Astra R2,"144p, sound",E06,111,bounce
+Astra R2,"144p, sound",E06,121,hit
+Astra R2,"144p, sound",E06,147,bounce
+Astra R2,"144p, sound",E06,156,hit
+Astra R2,"144p, sound",E06,177,bounce
+Astra R2,"144p, sound",E06,186,hit
+Astra R2,"144p, sound",E06,205,bounce
+Astra R2,"144p, sound",E06,218,hit
+Astra R2,"144p, sound",E06,242,bounce
+Astra R2,"144p, sound",E06,256,bounce
+Astra R2,"144p, sound",E07,9,bounce
+Astra R2,"144p, sound",E07,23,bounce
+Astra R2,"144p, sound",E07,38,bounce
+Astra R2,"144p, sound",E07,53,bounce
+Astra R2,"144p, sound",E07,108,hit
+Astra R2,"144p, sound",E07,121,bounce
+Astra R2,"144p, sound",E07,128,hit
+Astra R2,"144p, sound",E07,157,bounce
+Astra R2,"144p, sound",E07,166,hit
+Astra R2,"144p, sound",E07,203,hit
+Astra R2,"144p, sound",E07,209,bounce
+Astra R2,"144p, sound",E08,2,bounce
+Astra R2,"144p, sound",E08,16,bounce
+Astra R2,"144p, sound",E08,97,hit
+Astra R2,"144p, sound",E08,110,bounce
+Astra R2,"144p, sound",E08,119,hit
+Astra R2,"144p, sound",E08,142,bounce
+Astra R2,"144p, sound",E08,151,hit
+Astra R2,"144p, sound",E08,172,bounce
+Astra R2,"144p, sound",E08,185,hit
+Astra R2,"144p, sound",E08,211,bounce
+Astra R3,"144p, sound",E01,16,bounce
+Astra R3,"144p, sound",E01,35,bounce
+Astra R3,"144p, sound",E01,54,bounce
+Astra R3,"144p, sound",E01,119,hit
+Astra R3,"144p, sound",E01,135,bounce
+Astra R3,"144p, sound",E01,145,hit
+Astra R3,"144p, sound",E01,179,bounce
+Astra R3,"144p, sound",E01,194,hit
+Astra R3,"144p, sound",E01,216,hit
+Astra R3,"144p, sound",E01,225,bounce
+Astra R3,"144p, sound",E02,120,hit
+Astra R3,"144p, sound",E02,136,bounce
+Astra R3,"144p, sound",E02,147,hit
+Astra R3,"144p, sound",E02,176,bounce
+Astra R3,"144p, sound",E02,192,hit
+Astra R3,"144p, sound",E02,226,bounce
+Astra R3,"144p, sound",E02,240,hit
+Astra R3,"144p, sound",E02,266,bounce
+Astra R3,"144p, sound",E03,131,hit
+Astra R3,"144p, sound",E03,146,bounce
+Astra R3,"144p, sound",E03,156,hit
+Astra R3,"144p, sound",E03,181,bounce
+Astra R3,"144p, sound",E03,192,hit
+Astra R3,"144p, sound",E03,213,bounce
+Astra R3,"144p, sound",E03,225,hit
+Astra R3,"144p, sound",E03,245,bounce
+Astra R3,"144p, sound",E04,124,hit
+Astra R3,"144p, sound",E04,138,bounce
+Astra R3,"144p, sound",E04,147,hit
+Astra R3,"144p, sound",E04,172,bounce
+Astra R3,"144p, sound",E04,182,hit
+Astra R3,"144p, sound",E04,224,bounce
+Astra R3,"144p, sound",E04,243,hit
+Astra R3,"144p, sound",E04,270,bounce
+Astra R3,"144p, sound",E05,45,bounce
+Astra R3,"144p, sound",E05,60,bounce
+Astra R3,"144p, sound",E05,114,hit
+Astra R3,"144p, sound",E05,124,bounce
+Astra R3,"144p, sound",E05,131,hit
+Astra R3,"144p, sound",E05,173,bounce
+Astra R3,"144p, sound",E05,187,hit
+Astra R3,"144p, sound",E05,205,bounce
+Astra R3,"144p, sound",E06,75,hit
+Astra R3,"144p, sound",E06,86,bounce
+Astra R3,"144p, sound",E06,95,hit
+Astra R3,"144p, sound",E06,109,bounce
+Astra R3,"144p, sound",E06,120,hit
+Astra R3,"144p, sound",E06,147,bounce
+Astra R3,"144p, sound",E06,156,hit
+Astra R3,"144p, sound",E06,174,bounce
+Astra R3,"144p, sound",E06,185,hit
+Astra R3,"144p, sound",E06,206,bounce
+Astra R3,"144p, sound",E06,218,hit
+Astra R3,"144p, sound",E06,241,bounce
+Astra R3,"144p, sound",E06,256,bounce
+Astra R3,"144p, sound",E06,267,bounce
+Astra R3,"144p, sound",E07,108,hit
+Astra R3,"144p, sound",E07,120,bounce
+Astra R3,"144p, sound",E07,126,hit
+Astra R3,"144p, sound",E07,157,bounce
+Astra R3,"144p, sound",E07,166,hit
+Astra R3,"144p, sound",E07,203,hit
+Astra R3,"144p, sound",E07,211,bounce
+Astra R3,"144p, sound",E08,2,bounce
+Astra R3,"144p, sound",E08,97,hit
+Astra R3,"144p, sound",E08,110,bounce
+Astra R3,"144p, sound",E08,118,hit
+Astra R3,"144p, sound",E08,141,bounce
+Astra R3,"144p, sound",E08,151,hit
+Astra R3,"144p, sound",E08,179,bounce
+Astra R3,"144p, sound",E08,184,hit
+Astra R3,"144p, sound",E08,212,bounce
+Astra R4,"144p, sound",E01,1,bounce
+Astra R4,"144p, sound",E01,18,bounce
+Astra R4,"144p, sound",E01,36,bounce
+Astra R4,"144p, sound",E01,56,bounce
+Astra R4,"144p, sound",E01,120,hit
+Astra R4,"144p, sound",E01,134,bounce
+Astra R4,"144p, sound",E01,146,hit
+Astra R4,"144p, sound",E01,182,bounce
+Astra R4,"144p, sound",E01,195,hit
+Astra R4,"144p, sound",E01,216,hit
+Astra R4,"144p, sound",E02,122,hit
+Astra R4,"144p, sound",E02,141,bounce
+Astra R4,"144p, sound",E02,148,hit
+Astra R4,"144p, sound",E02,176,bounce
+Astra R4,"144p, sound",E02,193,hit
+Astra R4,"144p, sound",E02,222,bounce
+Astra R4,"144p, sound",E02,241,hit
+Astra R4,"144p, sound",E02,266,bounce
+Astra R4,"144p, sound",E03,132,hit
+Astra R4,"144p, sound",E03,149,bounce
+Astra R4,"144p, sound",E03,156,hit
+Astra R4,"144p, sound",E03,181,bounce
+Astra R4,"144p, sound",E03,193,hit
+Astra R4,"144p, sound",E03,215,bounce
+Astra R4,"144p, sound",E03,225,hit
+Astra R4,"144p, sound",E04,125,hit
+Astra R4,"144p, sound",E04,138,bounce
+Astra R4,"144p, sound",E04,147,hit
+Astra R4,"144p, sound",E04,172,bounce
+Astra R4,"144p, sound",E04,183,hit
+Astra R4,"144p, sound",E04,220,bounce
+Astra R4,"144p, sound",E04,244,hit
+Astra R4,"144p, sound",E05,45,bounce
+Astra R4,"144p, sound",E05,60,bounce
+Astra R4,"144p, sound",E05,114,hit
+Astra R4,"144p, sound",E05,125,bounce
+Astra R4,"144p, sound",E05,131,hit
+Astra R4,"144p, sound",E05,173,bounce
+Astra R4,"144p, sound",E05,186,hit
+Astra R4,"144p, sound",E05,212,bounce
+Astra R4,"144p, sound",E06,74,hit
+Astra R4,"144p, sound",E06,86,bounce
+Astra R4,"144p, sound",E06,95,hit
+Astra R4,"144p, sound",E06,110,bounce
+Astra R4,"144p, sound",E06,121,hit
+Astra R4,"144p, sound",E06,147,bounce
+Astra R4,"144p, sound",E06,157,hit
+Astra R4,"144p, sound",E06,177,bounce
+Astra R4,"144p, sound",E06,186,hit
+Astra R4,"144p, sound",E06,207,bounce
+Astra R4,"144p, sound",E06,218,hit
+Astra R4,"144p, sound",E06,240,bounce
+Astra R4,"144p, sound",E06,256,bounce
+Astra R4,"144p, sound",E07,9,bounce
+Astra R4,"144p, sound",E07,23,bounce
+Astra R4,"144p, sound",E07,38,bounce
+Astra R4,"144p, sound",E07,53,bounce
+Astra R4,"144p, sound",E07,108,hit
+Astra R4,"144p, sound",E07,121,bounce
+Astra R4,"144p, sound",E07,127,hit
+Astra R4,"144p, sound",E07,157,bounce
+Astra R4,"144p, sound",E07,166,hit
+Astra R4,"144p, sound",E07,202,hit
+Astra R4,"144p, sound",E07,211,bounce
+Astra R4,"144p, sound",E08,5,bounce
+Astra R4,"144p, sound",E08,96,hit
+Astra R4,"144p, sound",E08,109,bounce
+Astra R4,"144p, sound",E08,117,hit
+Astra R4,"144p, sound",E08,144,bounce
+Astra R4,"144p, sound",E08,150,hit
+Astra R4,"144p, sound",E08,173,bounce
+Astra R4,"144p, sound",E08,184,hit
+Astra R4,"144p, sound",E08,210,bounce
+Astra R5,"144p, sound",E01,17,bounce
+Astra R5,"144p, sound",E01,36,bounce
+Astra R5,"144p, sound",E01,55,bounce
+Astra R5,"144p, sound",E01,120,hit
+Astra R5,"144p, sound",E01,134,bounce
+Astra R5,"144p, sound",E01,146,hit
+Astra R5,"144p, sound",E01,181,bounce
+Astra R5,"144p, sound",E01,195,hit
+Astra R5,"144p, sound",E01,216,hit
+Astra R5,"144p, sound",E02,121,hit
+Astra R5,"144p, sound",E02,139,bounce
+Astra R5,"144p, sound",E02,147,hit
+Astra R5,"144p, sound",E02,175,bounce
+Astra R5,"144p, sound",E02,192,hit
+Astra R5,"144p, sound",E02,228,bounce
+Astra R5,"144p, sound",E02,240,hit
+Astra R5,"144p, sound",E02,272,bounce
+Astra R5,"144p, sound",E03,131,hit
+Astra R5,"144p, sound",E03,147,bounce
+Astra R5,"144p, sound",E03,156,hit
+Astra R5,"144p, sound",E03,182,bounce
+Astra R5,"144p, sound",E03,192,hit
+Astra R5,"144p, sound",E03,217,bounce
+Astra R5,"144p, sound",E03,225,hit
+Astra R5,"144p, sound",E04,124,hit
+Astra R5,"144p, sound",E04,138,bounce
+Astra R5,"144p, sound",E04,147,hit
+Astra R5,"144p, sound",E04,171,bounce
+Astra R5,"144p, sound",E04,183,hit
+Astra R5,"144p, sound",E04,218,bounce
+Astra R5,"144p, sound",E04,243,hit
+Astra R5,"144p, sound",E04,267,bounce
+Astra R5,"144p, sound",E05,44,bounce
+Astra R5,"144p, sound",E05,60,bounce
+Astra R5,"144p, sound",E05,114,hit
+Astra R5,"144p, sound",E05,125,bounce
+Astra R5,"144p, sound",E05,131,hit
+Astra R5,"144p, sound",E05,175,bounce
+Astra R5,"144p, sound",E05,187,hit
+Astra R5,"144p, sound",E05,207,bounce
+Astra R5,"144p, sound",E06,74,hit
+Astra R5,"144p, sound",E06,86,bounce
+Astra R5,"144p, sound",E06,95,hit
+Astra R5,"144p, sound",E06,112,bounce
+Astra R5,"144p, sound",E06,120,hit
+Astra R5,"144p, sound",E06,147,bounce
+Astra R5,"144p, sound",E06,156,hit
+Astra R5,"144p, sound",E06,178,bounce
+Astra R5,"144p, sound",E06,186,hit
+Astra R5,"144p, sound",E06,204,bounce
+Astra R5,"144p, sound",E06,217,hit
+Astra R5,"144p, sound",E06,241,bounce
+Astra R5,"144p, sound",E06,256,bounce
+Astra R5,"144p, sound",E07,9,bounce
+Astra R5,"144p, sound",E07,23,bounce
+Astra R5,"144p, sound",E07,38,bounce
+Astra R5,"144p, sound",E07,53,bounce
+Astra R5,"144p, sound",E07,108,hit
+Astra R5,"144p, sound",E07,121,bounce
+Astra R5,"144p, sound",E07,127,hit
+Astra R5,"144p, sound",E07,158,bounce
+Astra R5,"144p, sound",E07,166,hit
+Astra R5,"144p, sound",E07,202,hit
+Astra R5,"144p, sound",E07,210,bounce
+Astra R5,"144p, sound",E08,2,bounce
+Astra R5,"144p, sound",E08,14,bounce
+Astra R5,"144p, sound",E08,97,hit
+Astra R5,"144p, sound",E08,111,bounce
+Astra R5,"144p, sound",E08,119,hit
+Astra R5,"144p, sound",E08,143,bounce
+Astra R5,"144p, sound",E08,151,hit
+Astra R5,"144p, sound",E08,179,bounce
+Astra R5,"144p, sound",E08,185,hit
+Astra R5,"144p, sound",E08,212,bounce
+Astra H1,"1080p, sound",E01,0,bounce
+Astra H1,"1080p, sound",E01,19,bounce
+Astra H1,"1080p, sound",E01,37,bounce
+Astra H1,"1080p, sound",E01,57,bounce
+Astra H1,"1080p, sound",E01,121,hit
+Astra H1,"1080p, sound",E01,137,bounce
+Astra H1,"1080p, sound",E01,146,hit
+Astra H1,"1080p, sound",E01,180,bounce
+Astra H1,"1080p, sound",E01,200,hit
+Astra H1,"1080p, sound",E01,216,hit
+Astra H1,"1080p, sound",E01,229,bounce
+Astra H1,"1080p, sound",E01,249,bounce
+Astra H1,"1080p, sound",E01,266,bounce
+Astra H1,"1080p, sound",E01,280,bounce
+Astra H1,"1080p, sound",E02,48,bounce
+Astra H1,"1080p, sound",E02,66,bounce
+Astra H1,"1080p, sound",E02,122,hit
+Astra H1,"1080p, sound",E02,135,bounce
+Astra H1,"1080p, sound",E02,147,hit
+Astra H1,"1080p, sound",E02,189,bounce
+Astra H1,"1080p, sound",E02,192,hit
+Astra H1,"1080p, sound",E02,231,bounce
+Astra H1,"1080p, sound",E02,240,hit
+Astra H1,"1080p, sound",E02,268,bounce
+Astra H1,"1080p, sound",E02,295,bounce
+Astra H1,"1080p, sound",E02,315,bounce
+Astra H1,"1080p, sound",E02,327,bounce
+Astra H1,"1080p, sound",E02,340,bounce
+Astra H1,"1080p, sound",E02,351,bounce
+Astra H1,"1080p, sound",E03,14,bounce
+Astra H1,"1080p, sound",E03,30,bounce
+Astra H1,"1080p, sound",E03,131,hit
+Astra H1,"1080p, sound",E03,146,bounce
+Astra H1,"1080p, sound",E03,155,hit
+Astra H1,"1080p, sound",E03,180,bounce
+Astra H1,"1080p, sound",E03,192,hit
+Astra H1,"1080p, sound",E03,215,bounce
+Astra H1,"1080p, sound",E03,224,hit
+Astra H1,"1080p, sound",E03,252,bounce
+Astra H1,"1080p, sound",E03,271,bounce
+Astra H1,"1080p, sound",E03,287,bounce
+Astra H1,"1080p, sound",E04,1,bounce
+Astra H1,"1080p, sound",E04,123,hit
+Astra H1,"1080p, sound",E04,136,bounce
+Astra H1,"1080p, sound",E04,146,hit
+Astra H1,"1080p, sound",E04,169,bounce
+Astra H1,"1080p, sound",E04,182,hit
+Astra H1,"1080p, sound",E04,222,bounce
+Astra H1,"1080p, sound",E04,241,hit
+Astra H1,"1080p, sound",E04,265,bounce
+Astra H1,"1080p, sound",E04,303,bounce
+Astra H1,"1080p, sound",E04,315,bounce
+Astra H1,"1080p, sound",E04,326,bounce
+Astra H1,"1080p, sound",E04,335,bounce
+Astra H1,"1080p, sound",E04,340,bounce
+Astra H1,"1080p, sound",E04,343,bounce
+Astra H1,"1080p, sound",E05,44,bounce
+Astra H1,"1080p, sound",E05,60,bounce
+Astra H1,"1080p, sound",E05,114,hit
+Astra H1,"1080p, sound",E05,123,bounce
+Astra H1,"1080p, sound",E05,131,hit
+Astra H1,"1080p, sound",E05,173,bounce
+Astra H1,"1080p, sound",E05,186,hit
+Astra H1,"1080p, sound",E05,200,bounce
+Astra H1,"1080p, sound",E05,221,bounce
+Astra H1,"1080p, sound",E06,75,hit
+Astra H1,"1080p, sound",E06,85,bounce
+Astra H1,"1080p, sound",E06,94,hit
+Astra H1,"1080p, sound",E06,118,bounce
+Astra H1,"1080p, sound",E06,121,hit
+Astra H1,"1080p, sound",E06,147,bounce
+Astra H1,"1080p, sound",E06,156,hit
+Astra H1,"1080p, sound",E06,178,bounce
+Astra H1,"1080p, sound",E06,186,hit
+Astra H1,"1080p, sound",E06,205,bounce
+Astra H1,"1080p, sound",E06,218,hit
+Astra H1,"1080p, sound",E06,241,bounce
+Astra H1,"1080p, sound",E06,255,bounce
+Astra H1,"1080p, sound",E06,266,bounce
+Astra H1,"1080p, sound",E06,272,bounce
+Astra H1,"1080p, sound",E06,275,bounce
+Astra H1,"1080p, sound",E07,9,bounce
+Astra H1,"1080p, sound",E07,23,bounce
+Astra H1,"1080p, sound",E07,38,bounce
+Astra H1,"1080p, sound",E07,53,bounce
+Astra H1,"1080p, sound",E07,107,hit
+Astra H1,"1080p, sound",E07,120,bounce
+Astra H1,"1080p, sound",E07,127,hit
+Astra H1,"1080p, sound",E07,157,bounce
+Astra H1,"1080p, sound",E07,166,hit
+Astra H1,"1080p, sound",E07,202,hit
+Astra H1,"1080p, sound",E07,209,bounce
+Astra H1,"1080p, sound",E08,1,bounce
+Astra H1,"1080p, sound",E08,17,bounce
+Astra H1,"1080p, sound",E08,96,hit
+Astra H1,"1080p, sound",E08,108,bounce
+Astra H1,"1080p, sound",E08,118,hit
+Astra H1,"1080p, sound",E08,140,bounce
+Astra H1,"1080p, sound",E08,150,hit
+Astra H1,"1080p, sound",E08,171,bounce
+Astra H1,"1080p, sound",E08,184,hit
+Astra H1,"1080p, sound",E08,209,bounce
+Astra H2,"1080p, sound",E01,0,bounce
+Astra H2,"1080p, sound",E01,18,bounce
+Astra H2,"1080p, sound",E01,37,bounce
+Astra H2,"1080p, sound",E01,56,bounce
+Astra H2,"1080p, sound",E01,121,hit
+Astra H2,"1080p, sound",E01,137,bounce
+Astra H2,"1080p, sound",E01,146,hit
+Astra H2,"1080p, sound",E01,179,bounce
+Astra H2,"1080p, sound",E01,200,hit
+Astra H2,"1080p, sound",E01,216,hit
+Astra H2,"1080p, sound",E01,229,bounce
+Astra H2,"1080p, sound",E01,250,bounce
+Astra H2,"1080p, sound",E01,266,bounce
+Astra H2,"1080p, sound",E01,280,bounce
+Astra H2,"1080p, sound",E02,48,bounce
+Astra H2,"1080p, sound",E02,65,bounce
+Astra H2,"1080p, sound",E02,122,hit
+Astra H2,"1080p, sound",E02,135,bounce
+Astra H2,"1080p, sound",E02,147,hit
+Astra H2,"1080p, sound",E02,189,bounce
+Astra H2,"1080p, sound",E02,192,hit
+Astra H2,"1080p, sound",E02,230,bounce
+Astra H2,"1080p, sound",E02,240,hit
+Astra H2,"1080p, sound",E02,268,bounce
+Astra H2,"1080p, sound",E02,295,bounce
+Astra H2,"1080p, sound",E02,315,bounce
+Astra H2,"1080p, sound",E02,327,bounce
+Astra H2,"1080p, sound",E02,340,bounce
+Astra H2,"1080p, sound",E03,14,bounce
+Astra H2,"1080p, sound",E03,29,bounce
+Astra H2,"1080p, sound",E03,131,hit
+Astra H2,"1080p, sound",E03,146,bounce
+Astra H2,"1080p, sound",E03,155,hit
+Astra H2,"1080p, sound",E03,180,bounce
+Astra H2,"1080p, sound",E03,192,hit
+Astra H2,"1080p, sound",E03,215,bounce
+Astra H2,"1080p, sound",E03,225,hit
+Astra H2,"1080p, sound",E03,252,bounce
+Astra H2,"1080p, sound",E03,271,bounce
+Astra H2,"1080p, sound",E03,287,bounce
+Astra H2,"1080p, sound",E04,1,bounce
+Astra H2,"1080p, sound",E04,39,bounce
+Astra H2,"1080p, sound",E04,123,hit
+Astra H2,"1080p, sound",E04,136,bounce
+Astra H2,"1080p, sound",E04,146,hit
+Astra H2,"1080p, sound",E04,169,bounce
+Astra H2,"1080p, sound",E04,182,hit
+Astra H2,"1080p, sound",E04,222,bounce
+Astra H2,"1080p, sound",E04,241,hit
+Astra H2,"1080p, sound",E04,265,bounce
+Astra H2,"1080p, sound",E04,303,bounce
+Astra H2,"1080p, sound",E04,315,bounce
+Astra H2,"1080p, sound",E04,326,bounce
+Astra H2,"1080p, sound",E04,335,bounce
+Astra H2,"1080p, sound",E04,343,bounce
+Astra H2,"1080p, sound",E05,44,bounce
+Astra H2,"1080p, sound",E05,60,bounce
+Astra H2,"1080p, sound",E05,114,hit
+Astra H2,"1080p, sound",E05,123,bounce
+Astra H2,"1080p, sound",E05,131,hit
+Astra H2,"1080p, sound",E05,173,bounce
+Astra H2,"1080p, sound",E05,187,hit
+Astra H2,"1080p, sound",E05,200,bounce
+Astra H2,"1080p, sound",E05,221,bounce
+Astra H2,"1080p, sound",E06,75,hit
+Astra H2,"1080p, sound",E06,86,bounce
+Astra H2,"1080p, sound",E06,94,hit
+Astra H2,"1080p, sound",E06,118,bounce
+Astra H2,"1080p, sound",E06,121,hit
+Astra H2,"1080p, sound",E06,147,bounce
+Astra H2,"1080p, sound",E06,156,hit
+Astra H2,"1080p, sound",E06,178,bounce
+Astra H2,"1080p, sound",E06,186,hit
+Astra H2,"1080p, sound",E06,205,bounce
+Astra H2,"1080p, sound",E06,217,hit
+Astra H2,"1080p, sound",E06,241,bounce
+Astra H2,"1080p, sound",E06,256,bounce
+Astra H2,"1080p, sound",E06,266,bounce
+Astra H2,"1080p, sound",E06,272,bounce
+Astra H2,"1080p, sound",E06,275,bounce
+Astra H2,"1080p, sound",E07,9,bounce
+Astra H2,"1080p, sound",E07,23,bounce
+Astra H2,"1080p, sound",E07,38,bounce
+Astra H2,"1080p, sound",E07,53,bounce
+Astra H2,"1080p, sound",E07,107,hit
+Astra H2,"1080p, sound",E07,120,bounce
+Astra H2,"1080p, sound",E07,127,hit
+Astra H2,"1080p, sound",E07,157,bounce
+Astra H2,"1080p, sound",E07,166,hit
+Astra H2,"1080p, sound",E07,202,hit
+Astra H2,"1080p, sound",E07,209,bounce
+Astra H2,"1080p, sound",E08,1,bounce
+Astra H2,"1080p, sound",E08,17,bounce
+Astra H2,"1080p, sound",E08,96,hit
+Astra H2,"1080p, sound",E08,108,bounce
+Astra H2,"1080p, sound",E08,118,hit
+Astra H2,"1080p, sound",E08,140,bounce
+Astra H2,"1080p, sound",E08,150,hit
+Astra H2,"1080p, sound",E08,172,bounce
+Astra H2,"1080p, sound",E08,183,hit
+Astra H2,"1080p, sound",E08,209,bounce
+Astra H3,"1080p, sound",E01,0,bounce
+Astra H3,"1080p, sound",E01,18,bounce
+Astra H3,"1080p, sound",E01,37,bounce
+Astra H3,"1080p, sound",E01,56,bounce
+Astra H3,"1080p, sound",E01,121,hit
+Astra H3,"1080p, sound",E01,137,bounce
+Astra H3,"1080p, sound",E01,146,hit
+Astra H3,"1080p, sound",E01,180,bounce
+Astra H3,"1080p, sound",E01,200,hit
+Astra H3,"1080p, sound",E01,216,hit
+Astra H3,"1080p, sound",E01,229,bounce
+Astra H3,"1080p, sound",E01,250,bounce
+Astra H3,"1080p, sound",E01,266,bounce
+Astra H3,"1080p, sound",E01,280,bounce
+Astra H3,"1080p, sound",E02,48,bounce
+Astra H3,"1080p, sound",E02,66,bounce
+Astra H3,"1080p, sound",E02,122,hit
+Astra H3,"1080p, sound",E02,135,bounce
+Astra H3,"1080p, sound",E02,147,hit
+Astra H3,"1080p, sound",E02,189,bounce
+Astra H3,"1080p, sound",E02,193,hit
+Astra H3,"1080p, sound",E02,230,bounce
+Astra H3,"1080p, sound",E02,240,hit
+Astra H3,"1080p, sound",E02,268,bounce
+Astra H3,"1080p, sound",E02,295,bounce
+Astra H3,"1080p, sound",E02,315,bounce
+Astra H3,"1080p, sound",E02,327,bounce
+Astra H3,"1080p, sound",E02,340,bounce
+Astra H3,"1080p, sound",E03,14,bounce
+Astra H3,"1080p, sound",E03,30,bounce
+Astra H3,"1080p, sound",E03,131,hit
+Astra H3,"1080p, sound",E03,146,bounce
+Astra H3,"1080p, sound",E03,155,hit
+Astra H3,"1080p, sound",E03,180,bounce
+Astra H3,"1080p, sound",E03,192,hit
+Astra H3,"1080p, sound",E03,215,bounce
+Astra H3,"1080p, sound",E03,224,hit
+Astra H3,"1080p, sound",E03,252,bounce
+Astra H3,"1080p, sound",E03,271,bounce
+Astra H3,"1080p, sound",E03,287,bounce
+Astra H3,"1080p, sound",E04,1,bounce
+Astra H3,"1080p, sound",E04,124,hit
+Astra H3,"1080p, sound",E04,136,bounce
+Astra H3,"1080p, sound",E04,146,hit
+Astra H3,"1080p, sound",E04,169,bounce
+Astra H3,"1080p, sound",E04,182,hit
+Astra H3,"1080p, sound",E04,222,bounce
+Astra H3,"1080p, sound",E04,241,hit
+Astra H3,"1080p, sound",E04,265,bounce
+Astra H3,"1080p, sound",E04,303,bounce
+Astra H3,"1080p, sound",E04,315,bounce
+Astra H3,"1080p, sound",E04,326,bounce
+Astra H3,"1080p, sound",E04,334,bounce
+Astra H3,"1080p, sound",E04,343,bounce
+Astra H3,"1080p, sound",E05,60,bounce
+Astra H3,"1080p, sound",E05,114,hit
+Astra H3,"1080p, sound",E05,123,bounce
+Astra H3,"1080p, sound",E05,131,hit
+Astra H3,"1080p, sound",E05,173,bounce
+Astra H3,"1080p, sound",E05,186,hit
+Astra H3,"1080p, sound",E05,200,bounce
+Astra H3,"1080p, sound",E05,221,bounce
+Astra H3,"1080p, sound",E06,75,hit
+Astra H3,"1080p, sound",E06,85,bounce
+Astra H3,"1080p, sound",E06,94,hit
+Astra H3,"1080p, sound",E06,118,bounce
+Astra H3,"1080p, sound",E06,121,hit
+Astra H3,"1080p, sound",E06,147,bounce
+Astra H3,"1080p, sound",E06,156,hit
+Astra H3,"1080p, sound",E06,178,bounce
+Astra H3,"1080p, sound",E06,186,hit
+Astra H3,"1080p, sound",E06,205,bounce
+Astra H3,"1080p, sound",E06,217,hit
+Astra H3,"1080p, sound",E06,241,bounce
+Astra H3,"1080p, sound",E06,256,bounce
+Astra H3,"1080p, sound",E06,266,bounce
+Astra H3,"1080p, sound",E06,272,bounce
+Astra H3,"1080p, sound",E07,9,bounce
+Astra H3,"1080p, sound",E07,23,bounce
+Astra H3,"1080p, sound",E07,38,bounce
+Astra H3,"1080p, sound",E07,53,bounce
+Astra H3,"1080p, sound",E07,107,hit
+Astra H3,"1080p, sound",E07,120,bounce
+Astra H3,"1080p, sound",E07,127,hit
+Astra H3,"1080p, sound",E07,157,bounce
+Astra H3,"1080p, sound",E07,166,hit
+Astra H3,"1080p, sound",E07,202,hit
+Astra H3,"1080p, sound",E07,209,bounce
+Astra H3,"1080p, sound",E08,1,bounce
+Astra H3,"1080p, sound",E08,17,bounce
+Astra H3,"1080p, sound",E08,96,hit
+Astra H3,"1080p, sound",E08,108,bounce
+Astra H3,"1080p, sound",E08,118,hit
+Astra H3,"1080p, sound",E08,140,bounce
+Astra H3,"1080p, sound",E08,150,hit
+Astra H3,"1080p, sound",E08,172,bounce
+Astra H3,"1080p, sound",E08,184,hit
+Astra H3,"1080p, sound",E08,208,bounce
+Astra H4,"1080p, sound",E01,0,bounce
+Astra H4,"1080p, sound",E01,18,bounce
+Astra H4,"1080p, sound",E01,37,bounce
+Astra H4,"1080p, sound",E01,56,bounce
+Astra H4,"1080p, sound",E01,121,hit
+Astra H4,"1080p, sound",E01,137,bounce
+Astra H4,"1080p, sound",E01,146,hit
+Astra H4,"1080p, sound",E01,180,bounce
+Astra H4,"1080p, sound",E01,200,hit
+Astra H4,"1080p, sound",E01,216,hit
+Astra H4,"1080p, sound",E01,229,bounce
+Astra H4,"1080p, sound",E01,250,bounce
+Astra H4,"1080p, sound",E01,266,bounce
+Astra H4,"1080p, sound",E01,280,bounce
+Astra H4,"1080p, sound",E02,48,bounce
+Astra H4,"1080p, sound",E02,66,bounce
+Astra H4,"1080p, sound",E02,122,hit
+Astra H4,"1080p, sound",E02,135,bounce
+Astra H4,"1080p, sound",E02,146,hit
+Astra H4,"1080p, sound",E02,189,bounce
+Astra H4,"1080p, sound",E02,192,hit
+Astra H4,"1080p, sound",E02,230,bounce
+Astra H4,"1080p, sound",E02,240,hit
+Astra H4,"1080p, sound",E02,268,bounce
+Astra H4,"1080p, sound",E02,295,bounce
+Astra H4,"1080p, sound",E02,315,bounce
+Astra H4,"1080p, sound",E02,327,bounce
+Astra H4,"1080p, sound",E02,340,bounce
+Astra H4,"1080p, sound",E03,14,bounce
+Astra H4,"1080p, sound",E03,29,bounce
+Astra H4,"1080p, sound",E03,131,hit
+Astra H4,"1080p, sound",E03,146,bounce
+Astra H4,"1080p, sound",E03,155,hit
+Astra H4,"1080p, sound",E03,180,bounce
+Astra H4,"1080p, sound",E03,192,hit
+Astra H4,"1080p, sound",E03,215,bounce
+Astra H4,"1080p, sound",E03,224,hit
+Astra H4,"1080p, sound",E03,252,bounce
+Astra H4,"1080p, sound",E03,271,bounce
+Astra H4,"1080p, sound",E03,287,bounce
+Astra H4,"1080p, sound",E04,1,bounce
+Astra H4,"1080p, sound",E04,40,bounce
+Astra H4,"1080p, sound",E04,123,hit
+Astra H4,"1080p, sound",E04,136,bounce
+Astra H4,"1080p, sound",E04,146,hit
+Astra H4,"1080p, sound",E04,169,bounce
+Astra H4,"1080p, sound",E04,182,hit
+Astra H4,"1080p, sound",E04,222,bounce
+Astra H4,"1080p, sound",E04,241,hit
+Astra H4,"1080p, sound",E04,265,bounce
+Astra H4,"1080p, sound",E04,303,bounce
+Astra H4,"1080p, sound",E04,315,bounce
+Astra H4,"1080p, sound",E04,326,bounce
+Astra H4,"1080p, sound",E04,335,bounce
+Astra H4,"1080p, sound",E04,340,bounce
+Astra H4,"1080p, sound",E04,343,bounce
+Astra H4,"1080p, sound",E05,44,bounce
+Astra H4,"1080p, sound",E05,60,bounce
+Astra H4,"1080p, sound",E05,114,hit
+Astra H4,"1080p, sound",E05,123,bounce
+Astra H4,"1080p, sound",E05,131,hit
+Astra H4,"1080p, sound",E05,173,bounce
+Astra H4,"1080p, sound",E05,186,hit
+Astra H4,"1080p, sound",E05,200,bounce
+Astra H4,"1080p, sound",E05,221,bounce
+Astra H4,"1080p, sound",E06,75,hit
+Astra H4,"1080p, sound",E06,85,bounce
+Astra H4,"1080p, sound",E06,94,hit
+Astra H4,"1080p, sound",E06,118,bounce
+Astra H4,"1080p, sound",E06,121,hit
+Astra H4,"1080p, sound",E06,147,bounce
+Astra H4,"1080p, sound",E06,156,hit
+Astra H4,"1080p, sound",E06,178,bounce
+Astra H4,"1080p, sound",E06,186,hit
+Astra H4,"1080p, sound",E06,205,bounce
+Astra H4,"1080p, sound",E06,217,hit
+Astra H4,"1080p, sound",E06,241,bounce
+Astra H4,"1080p, sound",E06,255,bounce
+Astra H4,"1080p, sound",E06,265,bounce
+Astra H4,"1080p, sound",E06,272,bounce
+Astra H4,"1080p, sound",E07,9,bounce
+Astra H4,"1080p, sound",E07,23,bounce
+Astra H4,"1080p, sound",E07,38,bounce
+Astra H4,"1080p, sound",E07,53,bounce
+Astra H4,"1080p, sound",E07,107,hit
+Astra H4,"1080p, sound",E07,120,bounce
+Astra H4,"1080p, sound",E07,127,hit
+Astra H4,"1080p, sound",E07,157,bounce
+Astra H4,"1080p, sound",E07,166,hit
+Astra H4,"1080p, sound",E07,202,hit
+Astra H4,"1080p, sound",E07,209,bounce
+Astra H4,"1080p, sound",E08,1,bounce
+Astra H4,"1080p, sound",E08,17,bounce
+Astra H4,"1080p, sound",E08,96,hit
+Astra H4,"1080p, sound",E08,108,bounce
+Astra H4,"1080p, sound",E08,118,hit
+Astra H4,"1080p, sound",E08,140,bounce
+Astra H4,"1080p, sound",E08,150,hit
+Astra H4,"1080p, sound",E08,172,bounce
+Astra H4,"1080p, sound",E08,183,hit
+Astra H4,"1080p, sound",E08,209,bounce
+Astra H5,"1080p, sound",E01,0,bounce
+Astra H5,"1080p, sound",E01,18,bounce
+Astra H5,"1080p, sound",E01,37,bounce
+Astra H5,"1080p, sound",E01,56,bounce
+Astra H5,"1080p, sound",E01,121,hit
+Astra H5,"1080p, sound",E01,137,bounce
+Astra H5,"1080p, sound",E01,146,hit
+Astra H5,"1080p, sound",E01,180,bounce
+Astra H5,"1080p, sound",E01,200,hit
+Astra H5,"1080p, sound",E01,216,hit
+Astra H5,"1080p, sound",E01,229,bounce
+Astra H5,"1080p, sound",E01,250,bounce
+Astra H5,"1080p, sound",E01,266,bounce
+Astra H5,"1080p, sound",E01,280,bounce
+Astra H5,"1080p, sound",E02,48,bounce
+Astra H5,"1080p, sound",E02,66,bounce
+Astra H5,"1080p, sound",E02,122,hit
+Astra H5,"1080p, sound",E02,135,bounce
+Astra H5,"1080p, sound",E02,147,hit
+Astra H5,"1080p, sound",E02,189,bounce
+Astra H5,"1080p, sound",E02,192,hit
+Astra H5,"1080p, sound",E02,230,bounce
+Astra H5,"1080p, sound",E02,240,hit
+Astra H5,"1080p, sound",E02,268,bounce
+Astra H5,"1080p, sound",E02,295,bounce
+Astra H5,"1080p, sound",E02,315,bounce
+Astra H5,"1080p, sound",E02,327,bounce
+Astra H5,"1080p, sound",E02,340,bounce
+Astra H5,"1080p, sound",E02,351,bounce
+Astra H5,"1080p, sound",E03,14,bounce
+Astra H5,"1080p, sound",E03,27,bounce
+Astra H5,"1080p, sound",E03,131,hit
+Astra H5,"1080p, sound",E03,146,bounce
+Astra H5,"1080p, sound",E03,155,hit
+Astra H5,"1080p, sound",E03,180,bounce
+Astra H5,"1080p, sound",E03,192,hit
+Astra H5,"1080p, sound",E03,215,bounce
+Astra H5,"1080p, sound",E03,224,hit
+Astra H5,"1080p, sound",E03,252,bounce
+Astra H5,"1080p, sound",E03,271,bounce
+Astra H5,"1080p, sound",E03,287,bounce
+Astra H5,"1080p, sound",E04,1,bounce
+Astra H5,"1080p, sound",E04,123,hit
+Astra H5,"1080p, sound",E04,136,bounce
+Astra H5,"1080p, sound",E04,146,hit
+Astra H5,"1080p, sound",E04,169,bounce
+Astra H5,"1080p, sound",E04,182,hit
+Astra H5,"1080p, sound",E04,222,bounce
+Astra H5,"1080p, sound",E04,241,hit
+Astra H5,"1080p, sound",E04,265,bounce
+Astra H5,"1080p, sound",E04,303,bounce
+Astra H5,"1080p, sound",E04,315,bounce
+Astra H5,"1080p, sound",E04,326,bounce
+Astra H5,"1080p, sound",E04,335,bounce
+Astra H5,"1080p, sound",E04,340,bounce
+Astra H5,"1080p, sound",E04,343,bounce
+Astra H5,"1080p, sound",E05,44,bounce
+Astra H5,"1080p, sound",E05,60,bounce
+Astra H5,"1080p, sound",E05,114,hit
+Astra H5,"1080p, sound",E05,123,bounce
+Astra H5,"1080p, sound",E05,131,hit
+Astra H5,"1080p, sound",E05,173,bounce
+Astra H5,"1080p, sound",E05,186,hit
+Astra H5,"1080p, sound",E05,200,bounce
+Astra H5,"1080p, sound",E05,221,bounce
+Astra H5,"1080p, sound",E06,75,hit
+Astra H5,"1080p, sound",E06,85,bounce
+Astra H5,"1080p, sound",E06,94,hit
+Astra H5,"1080p, sound",E06,118,bounce
+Astra H5,"1080p, sound",E06,121,hit
+Astra H5,"1080p, sound",E06,147,bounce
+Astra H5,"1080p, sound",E06,156,hit
+Astra H5,"1080p, sound",E06,178,bounce
+Astra H5,"1080p, sound",E06,186,hit
+Astra H5,"1080p, sound",E06,205,bounce
+Astra H5,"1080p, sound",E06,217,hit
+Astra H5,"1080p, sound",E06,241,bounce
+Astra H5,"1080p, sound",E06,255,bounce
+Astra H5,"1080p, sound",E06,266,bounce
+Astra H5,"1080p, sound",E06,272,bounce
+Astra H5,"1080p, sound",E07,9,bounce
+Astra H5,"1080p, sound",E07,23,bounce
+Astra H5,"1080p, sound",E07,38,bounce
+Astra H5,"1080p, sound",E07,53,bounce
+Astra H5,"1080p, sound",E07,107,hit
+Astra H5,"1080p, sound",E07,120,bounce
+Astra H5,"1080p, sound",E07,127,hit
+Astra H5,"1080p, sound",E07,157,bounce
+Astra H5,"1080p, sound",E07,166,hit
+Astra H5,"1080p, sound",E07,202,hit
+Astra H5,"1080p, sound",E07,209,bounce
+Astra H5,"1080p, sound",E08,1,bounce
+Astra H5,"1080p, sound",E08,17,bounce
+Astra H5,"1080p, sound",E08,96,hit
+Astra H5,"1080p, sound",E08,108,bounce
+Astra H5,"1080p, sound",E08,118,hit
+Astra H5,"1080p, sound",E08,140,bounce
+Astra H5,"1080p, sound",E08,150,hit
+Astra H5,"1080p, sound",E08,172,bounce
+Astra H5,"1080p, sound",E08,183,hit
+Astra H5,"1080p, sound",E08,209,bounce
+Opus clean,"144p, sound",E01,121,hit
+Opus clean,"144p, sound",E01,137,bounce
+Opus clean,"144p, sound",E01,145,hit
+Opus clean,"144p, sound",E01,178,bounce
+Opus clean,"144p, sound",E01,195,hit
+Opus clean,"144p, sound",E01,216,hit
+Opus clean,"144p, sound",E02,122,hit
+Opus clean,"144p, sound",E02,136,bounce
+Opus clean,"144p, sound",E02,147,hit
+Opus clean,"144p, sound",E02,174,bounce
+Opus clean,"144p, sound",E02,194,hit
+Opus clean,"144p, sound",E02,227,bounce
+Opus clean,"144p, sound",E02,240,hit
+Opus clean,"144p, sound",E02,266,bounce
+Opus clean,"144p, sound",E03,131,hit
+Opus clean,"144p, sound",E03,145,bounce
+Opus clean,"144p, sound",E03,156,hit
+Opus clean,"144p, sound",E03,176,bounce
+Opus clean,"144p, sound",E03,192,hit
+Opus clean,"144p, sound",E03,214,bounce
+Opus clean,"144p, sound",E03,225,hit
+Opus clean,"144p, sound",E04,124,hit
+Opus clean,"144p, sound",E04,137,bounce
+Opus clean,"144p, sound",E04,146,hit
+Opus clean,"144p, sound",E04,170,bounce
+Opus clean,"144p, sound",E04,183,hit
+Opus clean,"144p, sound",E04,225,bounce
+Opus clean,"144p, sound",E04,231,hit
+Opus clean,"144p, sound",E04,244,bounce
+Opus clean,"144p, sound",E05,115,hit
+Opus clean,"144p, sound",E05,126,bounce
+Opus clean,"144p, sound",E05,130,hit
+Opus clean,"144p, sound",E05,180,bounce
+Opus clean,"144p, sound",E05,186,hit
+Opus clean,"144p, sound",E05,200,bounce
+Opus clean,"144p, sound",E06,75,hit
+Opus clean,"144p, sound",E06,87,bounce
+Opus clean,"144p, sound",E06,95,hit
+Opus clean,"144p, sound",E06,109,bounce
+Opus clean,"144p, sound",E06,121,hit
+Opus clean,"144p, sound",E06,148,bounce
+Opus clean,"144p, sound",E06,157,hit
+Opus clean,"144p, sound",E06,173,bounce
+Opus clean,"144p, sound",E06,187,hit
+Opus clean,"144p, sound",E06,207,bounce
+Opus clean,"144p, sound",E06,218,hit
+Opus clean,"144p, sound",E07,109,hit
+Opus clean,"144p, sound",E07,122,bounce
+Opus clean,"144p, sound",E07,128,hit
+Opus clean,"144p, sound",E07,158,bounce
+Opus clean,"144p, sound",E07,167,hit
+Opus clean,"144p, sound",E07,203,hit
+Opus clean,"144p, sound",E07,207,bounce
+Opus clean,"144p, sound",E08,98,hit
+Opus clean,"144p, sound",E08,112,bounce
+Opus clean,"144p, sound",E08,120,hit
+Opus clean,"144p, sound",E08,143,bounce
+Opus clean,"144p, sound",E08,152,hit
+Opus clean,"144p, sound",E08,180,bounce
+Opus clean,"144p, sound",E08,185,hit
+Opus clean,"1080p, sound",E01,0,bounce
+Opus clean,"1080p, sound",E01,18,bounce
+Opus clean,"1080p, sound",E01,37,bounce
+Opus clean,"1080p, sound",E01,56,bounce
+Opus clean,"1080p, sound",E01,121,hit
+Opus clean,"1080p, sound",E01,137,bounce
+Opus clean,"1080p, sound",E01,146,hit
+Opus clean,"1080p, sound",E01,180,bounce
+Opus clean,"1080p, sound",E01,200,hit
+Opus clean,"1080p, sound",E01,216,hit
+Opus clean,"1080p, sound",E01,229,bounce
+Opus clean,"1080p, sound",E01,250,bounce
+Opus clean,"1080p, sound",E01,266,bounce
+Opus clean,"1080p, sound",E02,48,bounce
+Opus clean,"1080p, sound",E02,66,bounce
+Opus clean,"1080p, sound",E02,122,hit
+Opus clean,"1080p, sound",E02,135,bounce
+Opus clean,"1080p, sound",E02,147,hit
+Opus clean,"1080p, sound",E02,189,bounce
+Opus clean,"1080p, sound",E02,192,hit
+Opus clean,"1080p, sound",E02,230,bounce
+Opus clean,"1080p, sound",E02,240,hit
+Opus clean,"1080p, sound",E02,268,bounce
+Opus clean,"1080p, sound",E02,295,bounce
+Opus clean,"1080p, sound",E03,14,bounce
+Opus clean,"1080p, sound",E03,29,bounce
+Opus clean,"1080p, sound",E03,131,hit
+Opus clean,"1080p, sound",E03,146,bounce
+Opus clean,"1080p, sound",E03,155,hit
+Opus clean,"1080p, sound",E03,180,bounce
+Opus clean,"1080p, sound",E03,192,hit
+Opus clean,"1080p, sound",E03,215,bounce
+Opus clean,"1080p, sound",E03,225,hit
+Opus clean,"1080p, sound",E03,252,bounce
+Opus clean,"1080p, sound",E03,271,bounce
+Opus clean,"1080p, sound",E03,287,bounce
+Opus clean,"1080p, sound",E04,40,bounce
+Opus clean,"1080p, sound",E04,123,hit
+Opus clean,"1080p, sound",E04,136,bounce
+Opus clean,"1080p, sound",E04,146,hit
+Opus clean,"1080p, sound",E04,169,bounce
+Opus clean,"1080p, sound",E04,182,hit
+Opus clean,"1080p, sound",E04,222,bounce
+Opus clean,"1080p, sound",E04,241,hit
+Opus clean,"1080p, sound",E04,265,bounce
+Opus clean,"1080p, sound",E04,340,bounce
+Opus clean,"1080p, sound",E05,44,bounce
+Opus clean,"1080p, sound",E05,60,bounce
+Opus clean,"1080p, sound",E05,114,hit
+Opus clean,"1080p, sound",E05,123,bounce
+Opus clean,"1080p, sound",E05,131,hit
+Opus clean,"1080p, sound",E05,173,bounce
+Opus clean,"1080p, sound",E05,186,hit
+Opus clean,"1080p, sound",E05,200,bounce
+Opus clean,"1080p, sound",E05,221,bounce
+Opus clean,"1080p, sound",E06,75,hit
+Opus clean,"1080p, sound",E06,86,bounce
+Opus clean,"1080p, sound",E06,94,hit
+Opus clean,"1080p, sound",E06,118,bounce
+Opus clean,"1080p, sound",E06,121,hit
+Opus clean,"1080p, sound",E06,147,bounce
+Opus clean,"1080p, sound",E06,156,hit
+Opus clean,"1080p, sound",E06,178,bounce
+Opus clean,"1080p, sound",E06,186,hit
+Opus clean,"1080p, sound",E06,205,bounce
+Opus clean,"1080p, sound",E06,218,hit
+Opus clean,"1080p, sound",E06,241,bounce
+Opus clean,"1080p, sound",E06,256,bounce
+Opus clean,"1080p, sound",E06,266,bounce
+Opus clean,"1080p, sound",E06,272,bounce
+Opus clean,"1080p, sound",E07,9,bounce
+Opus clean,"1080p, sound",E07,23,bounce
+Opus clean,"1080p, sound",E07,38,bounce
+Opus clean,"1080p, sound",E07,53,bounce
+Opus clean,"1080p, sound",E07,107,hit
+Opus clean,"1080p, sound",E07,120,bounce
+Opus clean,"1080p, sound",E07,127,hit
+Opus clean,"1080p, sound",E07,157,bounce
+Opus clean,"1080p, sound",E07,166,hit
+Opus clean,"1080p, sound",E07,203,hit
+Opus clean,"1080p, sound",E07,209,bounce
+Opus clean,"1080p, sound",E08,1,bounce
+Opus clean,"1080p, sound",E08,16,bounce
+Opus clean,"1080p, sound",E08,96,hit
+Opus clean,"1080p, sound",E08,108,bounce
+Opus clean,"1080p, sound",E08,118,hit
+Opus clean,"1080p, sound",E08,140,bounce
+Opus clean,"1080p, sound",E08,150,hit
+Opus clean,"1080p, sound",E08,172,bounce
+Opus clean,"1080p, sound",E08,183,hit
+Opus clean,"1080p, sound",E08,209,bounce
+Opus first,"144p, sound",E01,121,hit
+Opus first,"144p, sound",E01,136,bounce
+Opus first,"144p, sound",E01,146,hit
+Opus first,"144p, sound",E01,178,bounce
+Opus first,"144p, sound",E01,196,hit
+Opus first,"144p, sound",E01,215,hit
+Opus first,"144p, sound",E02,121,hit
+Opus first,"144p, sound",E02,141,bounce
+Opus first,"144p, sound",E02,147,hit
+Opus first,"144p, sound",E02,180,bounce
+Opus first,"144p, sound",E02,192,hit
+Opus first,"144p, sound",E02,232,bounce
+Opus first,"144p, sound",E02,240,hit
+Opus first,"144p, sound",E02,266,bounce
+Opus first,"144p, sound",E03,130,hit
+Opus first,"144p, sound",E03,147,bounce
+Opus first,"144p, sound",E03,156,hit
+Opus first,"144p, sound",E03,184,bounce
+Opus first,"144p, sound",E03,195,hit
+Opus first,"144p, sound",E03,216,bounce
+Opus first,"144p, sound",E03,224,hit
+Opus first,"144p, sound",E04,122,hit
+Opus first,"144p, sound",E04,138,bounce
+Opus first,"144p, sound",E04,145,hit
+Opus first,"144p, sound",E04,176,bounce
+Opus first,"144p, sound",E04,188,hit
+Opus first,"144p, sound",E04,232,bounce
+Opus first,"144p, sound",E04,244,hit
+Opus first,"144p, sound",E04,262,bounce
+Opus first,"144p, sound",E05,113,hit
+Opus first,"144p, sound",E05,125,bounce
+Opus first,"144p, sound",E05,131,hit
+Opus first,"144p, sound",E05,173,bounce
+Opus first,"144p, sound",E05,185,hit
+Opus first,"144p, sound",E05,197,bounce
+Opus first,"144p, sound",E06,74,hit
+Opus first,"144p, sound",E06,86,bounce
+Opus first,"144p, sound",E06,94,hit
+Opus first,"144p, sound",E06,107,bounce
+Opus first,"144p, sound",E06,124,hit
+Opus first,"144p, sound",E06,146,bounce
+Opus first,"144p, sound",E06,156,hit
+Opus first,"144p, sound",E06,171,bounce
+Opus first,"144p, sound",E06,186,hit
+Opus first,"144p, sound",E06,204,bounce
+Opus first,"144p, sound",E06,218,hit
+Opus first,"144p, sound",E07,107,hit
+Opus first,"144p, sound",E07,116,bounce
+Opus first,"144p, sound",E07,120,hit
+Opus first,"144p, sound",E07,157,bounce
+Opus first,"144p, sound",E07,167,hit
+Opus first,"144p, sound",E07,202,hit
+Opus first,"144p, sound",E07,211,bounce
+Opus first,"144p, sound",E08,96,hit
+Opus first,"144p, sound",E08,109,bounce
+Opus first,"144p, sound",E08,116,hit
+Opus first,"144p, sound",E08,143,bounce
+Opus first,"144p, sound",E08,150,hit
+Opus first,"144p, sound",E08,175,bounce
+Opus first,"144p, sound",E08,187,hit
+Opus first,"144p, sound",E08,206,bounce
+Opus first,"1080p, sound",E01,121,hit
+Opus first,"1080p, sound",E01,137,bounce
+Opus first,"1080p, sound",E01,146,hit
+Opus first,"1080p, sound",E01,179,bounce
+Opus first,"1080p, sound",E01,200,hit
+Opus first,"1080p, sound",E01,216,hit
+Opus first,"1080p, sound",E01,229,bounce
+Opus first,"1080p, sound",E02,122,hit
+Opus first,"1080p, sound",E02,135,bounce
+Opus first,"1080p, sound",E02,147,hit
+Opus first,"1080p, sound",E02,189,bounce
+Opus first,"1080p, sound",E02,193,hit
+Opus first,"1080p, sound",E02,230,bounce
+Opus first,"1080p, sound",E02,240,hit
+Opus first,"1080p, sound",E02,268,bounce
+Opus first,"1080p, sound",E02,295,bounce
+Opus first,"1080p, sound",E03,131,hit
+Opus first,"1080p, sound",E03,146,bounce
+Opus first,"1080p, sound",E03,155,hit
+Opus first,"1080p, sound",E03,180,bounce
+Opus first,"1080p, sound",E03,192,hit
+Opus first,"1080p, sound",E03,215,bounce
+Opus first,"1080p, sound",E03,225,hit
+Opus first,"1080p, sound",E03,252,bounce
+Opus first,"1080p, sound",E04,124,hit
+Opus first,"1080p, sound",E04,136,bounce
+Opus first,"1080p, sound",E04,146,hit
+Opus first,"1080p, sound",E04,169,bounce
+Opus first,"1080p, sound",E04,182,hit
+Opus first,"1080p, sound",E04,222,bounce
+Opus first,"1080p, sound",E04,241,hit
+Opus first,"1080p, sound",E04,266,bounce
+Opus first,"1080p, sound",E05,114,hit
+Opus first,"1080p, sound",E05,123,bounce
+Opus first,"1080p, sound",E05,131,hit
+Opus first,"1080p, sound",E05,173,bounce
+Opus first,"1080p, sound",E05,186,hit
+Opus first,"1080p, sound",E05,200,bounce
+Opus first,"1080p, sound",E05,221,bounce
+Opus first,"1080p, sound",E06,75,hit
+Opus first,"1080p, sound",E06,86,bounce
+Opus first,"1080p, sound",E06,94,hit
+Opus first,"1080p, sound",E06,118,bounce
+Opus first,"1080p, sound",E06,121,hit
+Opus first,"1080p, sound",E06,147,bounce
+Opus first,"1080p, sound",E06,156,hit
+Opus first,"1080p, sound",E06,178,bounce
+Opus first,"1080p, sound",E06,186,hit
+Opus first,"1080p, sound",E06,205,bounce
+Opus first,"1080p, sound",E06,218,hit
+Opus first,"1080p, sound",E06,241,bounce
+Opus first,"1080p, sound",E07,107,hit
+Opus first,"1080p, sound",E07,120,bounce
+Opus first,"1080p, sound",E07,127,hit
+Opus first,"1080p, sound",E07,157,bounce
+Opus first,"1080p, sound",E07,166,hit
+Opus first,"1080p, sound",E07,202,hit
+Opus first,"1080p, sound",E07,209,bounce
+Opus first,"1080p, sound",E08,96,hit
+Opus first,"1080p, sound",E08,108,bounce
+Opus first,"1080p, sound",E08,118,hit
+Opus first,"1080p, sound",E08,140,bounce
+Opus first,"1080p, sound",E08,150,hit
+Opus first,"1080p, sound",E08,172,bounce
+Opus first,"1080p, sound",E08,184,hit
+Opus first,"1080p, sound",E08,209,bounce
